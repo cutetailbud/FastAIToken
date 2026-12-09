@@ -46,7 +46,6 @@ GEMINI = [
 
 # (model, same-price aliases or None, weekday peak x2, in, out, cache write, cache read)
 DEEPSEEK = [
-    ("deepseek-v4-flash", None, True, "1.05", "3.15", "1.05", "0.035"),
     ("deepseek-v4-pro", "deepseek-v4-pro-ga-260813", False, "6.30", "18.90", "6.30", "0.21"),
     ("deepseek-v4-1-flash-261017", "deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek/deepseek-flash",
      True, "0.70", "2.80", "0.70", "0.014"),
@@ -85,12 +84,14 @@ DOUBAO = [
 ]
 
 # Vendor official CNY prices per 1M tokens: (in, out, cache read or None if unknown).
-# DeepSeek: off-peak price; the vendor doubles it at weekday peak. Our deepseek-v4-pro is flat, so its ratio
-# is 140% off-peak and 70% at the vendor's peak. hy4: list price (vendor runs 50% off until 2026-12-31).
+# DeepSeek defines its off-peak price as half the weekday-peak price, so the peak one is the standard price.
+# Store the official price for whichever window our own listed price sits in: the flash row is listed off-peak
+# (and doubles at peak like the vendor), so it takes the official off-peak price; deepseek-v4-pro is listed flat,
+# so it takes the official standard (peak) price. Both then come out at 70%.
+# hy4: list price (vendor runs 50% off until 2026-12-31).
 OFFICIAL_AS_OF = "2026-11"
 OFFICIAL_CNY = {
-    ("deepseek-v4-flash", None): ("1.00", "4.00", "0.02"),
-    ("deepseek-v4-pro", None): ("4.50", "13.50", "0.15"),
+    ("deepseek-v4-pro", None): ("9.00", "27.00", "0.30"),  # standard (peak) price; we list a flat price
     ("deepseek-v4-1-flash-261017", None): ("1.00", "4.00", "0.02"),
     ("hy4", None): ("6.00", "18.00", "0.30"),
     ("minimax-m4", None): ("5.00", "20.00", "0.30"),

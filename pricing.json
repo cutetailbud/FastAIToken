@@ -86,7 +86,7 @@
       "vs_official_price": null,
       "vs_official_price_range": [
         0.5,
-        1.4
+        1.05
       ]
     },
     {
@@ -462,27 +462,6 @@
       "cache_read": 0.15
     },
     {
-      "model": "deepseek-v4-flash",
-      "provider": "deepseek",
-      "unit": "USD/1M tokens",
-      "input": 1.05,
-      "output": 3.15,
-      "cache_write": 1.05,
-      "cache_read": 0.035,
-      "same_price": [],
-      "peak": "weekdays 09:00-12:00, 14:00-18:00 GMT+8 x2",
-      "official_cny": {
-        "input": 1.0,
-        "output": 4.0,
-        "cache_read": 0.02
-      },
-      "vs_official": {
-        "input": 1.05,
-        "output": 0.7875,
-        "cache_read": 1.75
-      }
-    },
-    {
       "model": "deepseek-v4-pro",
       "provider": "deepseek",
       "unit": "USD/1M tokens",
@@ -495,14 +474,14 @@
       ],
       "peak": null,
       "official_cny": {
-        "input": 4.5,
-        "output": 13.5,
-        "cache_read": 0.15
+        "input": 9.0,
+        "output": 27.0,
+        "cache_read": 0.3
       },
       "vs_official": {
-        "input": 1.4,
-        "output": 1.4,
-        "cache_read": 1.4
+        "input": 0.7,
+        "output": 0.7,
+        "cache_read": 0.7
       }
     },
     {

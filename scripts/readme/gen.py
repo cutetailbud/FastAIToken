@@ -202,8 +202,8 @@ def render(lc):
     a(f"## {t['video_title']}\n")
     a(t["video_desc"] + "\n")
     a(f"### {t['per_sec']}\n")
-    a(table([t["c_model"], t["c_default"], "480p", "720p", "768p", "1080p", "2K", "4K"],
-            [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs] for n, mid, *xs in VIDEO_SEC]))
+    a(table([t["c_model"], t["c_default"], "480p", "720p", "768p", "1080p", "2K", "4K", t["c_disc"]],
+            [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs] + [D(1)] for n, mid, *xs in VIDEO_SEC]))
     a(f"### {t['per_tok']}\n")
     a(t["tok_format"] + "\n")
 
@@ -212,8 +212,8 @@ def render(lc):
             return "—"
         x, y = s.split("/")
         return f"${x} / ${y}"
-    a(table([t["c_model"], "480p", "720p", "1080p", "4K"],
-            [[f"{n}<br><sub>{mid}</sub>"] + [rn(x) for x in xs] for n, mid, *xs in VIDEO_TOK]))
+    a(table([t["c_model"], "480p", "720p", "1080p", "4K", t["c_disc"]],
+            [[f"{n}<br><sub>{mid}</sub>"] + [rn(x) for x in xs] + [D(1)] for n, mid, *xs in VIDEO_TOK]))
 
     # ---------- Quick start ----------
     a(f"## {t['qs_title']}\n")

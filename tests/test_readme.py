@@ -44,8 +44,7 @@ class PriceMath(unittest.TestCase):
             self.assertIn((m, c), data.OFFICIAL_CNY, f"{m} ({c}) has no official CNY price")
         self.assertEqual(len(gen.cn_rows()), len(data.OFFICIAL_CNY))
         lo, hi = gen.cn_span()
-        # Most rows sit below the vendor's official price, but not all: our deepseek-v4-pro is flat
-        # while the vendor doubles at peak (140% off-peak), and minimax-m4 lists at 105%.
+        # Most rows sit below the vendor's official price, but not all: minimax-m4 lists at 105%.
         self.assertTrue(0.1 <= lo <= hi <= 2, (lo, hi))
 
 
