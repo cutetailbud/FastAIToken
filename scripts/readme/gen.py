@@ -10,7 +10,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from data import *
 from i18n import T, ORDER
-from extra import E, RATE, cn_range, disc, pct, ratio
+from extra import E, RATE, cn_range, disc, pct, ratio, ratio_short
 
 URL = "https://www.fastaitoken.com/"
 QQ_GROUP = "1019537221"
@@ -75,6 +75,46 @@ def cn_span():
     return min(xs), max(xs)
 
 
+VID_RES = ("default", "480p", "720p", "768p", "1080p", "2k", "4k")
+
+
+def vid_cell(lc, rs):
+    """One discount cell: a single value when every resolution agrees, else the span."""
+    if not rs:
+        return "—"
+    lo, hi = min(rs), max(rs)
+    return ratio_short(lc, hi) if hi - lo < 0.015 else f"{ratio_short(lc, lo)} – {ratio_short(lc, hi)}"
+
+
+def vid_sec_ratios(mid, cells):
+    """list price / vendor official price per resolution, for one per-second video row."""
+    e = OFFICIAL_VIDEO_SEC.get(mid)
+    if not e:
+        return []
+    cur, off = e
+    k = RATE if cur == "USD" else 1  # a USD upstream is paid in CNY credit, so bring it to CNY first
+    return [float(v) / (float(off[r]) * k) for r, v in zip(VID_RES, cells, strict=True) if v != "-" and r in off]
+
+
+def vid_tok_ratios(mid, cells):
+    """Same for the per-token table, across both the list and no-reference prices."""
+    off = OFFICIAL_VIDEO_TOK.get(mid)
+    if not off:
+        return []
+    rs = []
+    for r, v in zip(("480p", "720p", "1080p", "4k"), cells, strict=True):
+        if v != "-" and r in off:
+            rs += [float(x) / float(y) for x, y in zip(v.split("/"), off[r], strict=True)]
+    return rs
+
+
+def vid_span():
+    """(lowest, highest) ratio over every video row that has an official price."""
+    xs = [x for n, mid, *c in VIDEO_SEC for x in vid_sec_ratios(mid.split(",")[0].strip(), c)]
+    xs += [x for n, mid, *c in VIDEO_TOK for x in vid_tok_ratios(mid, c)]
+    return min(xs), max(xs)
+
+
 def cn_disc(lc, t, m, c, i, o, r):
     x = cn_ratios(m, c, i, o, r)
     if len(set(x.values())) == 1:
@@ -129,7 +169,7 @@ def render(lc):
     a(table([t["c_group"], t["c_mult"], t["c_disc"]], [[n, f"{m}x", c] for n, m, c in [
         (G["oai_welfare"], 0.06, D(0.06)), (G["oai_std"], 0.2, D(0.2)), (G["oai_backup"], 0.25, D(0.25)),
         (G["oai_pro"], 0.3, D(0.3)), (G["oai_ent"], 0.5, D(0.5)), (G["cl_max"], 1.5, D(1.5)), (G["cl_ent"], 1.9, D(1.9)),
-        (t["gem"], 0.8, D(0.8)), (t["cn"], 1, cn_cell), (t["vid"], 1, "—")]]))
+        (t["gem"], 0.8, D(0.8)), (t["cn"], 1, cn_cell), (t["vid"], 1, cn_range(lc, *vid_span()))]]))
 
     gh = [t["c_group"], t["c_mult"], t["c_disc"], t["c_tags"]]
     ga = "lrrl"
@@ -202,8 +242,9 @@ def render(lc):
     a(f"## {t['video_title']}\n")
     a(t["video_desc"] + "\n")
     a(f"### {t['per_sec']}\n")
-    a(table([t["c_model"], t["c_default"], "480p", "720p", "768p", "1080p", "2K", "4K"],
-            [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs] for n, mid, *xs in VIDEO_SEC]))
+    a(table([t["c_model"], t["c_default"], "480p", "720p", "768p", "1080p", "2K", "4K", t["c_disc"]],
+            [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs]
+             + [vid_cell(lc, vid_sec_ratios(mid.split(",")[0].strip(), xs))] for n, mid, *xs in VIDEO_SEC]))
     a(f"### {t['per_tok']}\n")
     a(t["tok_format"] + "\n")
 
@@ -212,8 +253,9 @@ def render(lc):
             return "—"
         x, y = s.split("/")
         return f"${x} / ${y}"
-    a(table([t["c_model"], "480p", "720p", "1080p", "4K"],
-            [[f"{n}<br><sub>{mid}</sub>"] + [rn(x) for x in xs] for n, mid, *xs in VIDEO_TOK]))
+    a(table([t["c_model"], "480p", "720p", "1080p", "4K", t["c_disc"]],
+            [[f"{n}<br><sub>{mid}</sub>"] + [rn(x) for x in xs]
+             + [vid_cell(lc, vid_tok_ratios(mid, xs))] for n, mid, *xs in VIDEO_TOK]))
 
     # ---------- Quick start ----------
     a(f"## {t['qs_title']}\n")
@@ -278,8 +320,9 @@ def pricing():
         if g["id"] == "cn-models":  # priced in CNY: compared per model with the official CNY price
             g["vs_official_price"] = None
             g["vs_official_price_range"] = list(cn_span())
-        elif g["id"] == "video":  # vendors price in CNY too; no official prices recorded yet
+        elif g["id"] == "video":  # compared per model with the vendor's official price
             g["vs_official_price"] = None
+            g["vs_official_price_range"] = [round(x, 4) for x in vid_span()]
 
     def tok(model, provider, inp, out, cw, cr, **kw):
         return dict(model=model, provider=provider, unit="USD/1M tokens",
@@ -323,15 +366,20 @@ def pricing():
                                              "-" if x["cache_read"] is None else x["cache_read"])
     res = ["default", "480p", "720p", "768p", "1080p", "2k", "4k"]
     for n, mid, *xs in VIDEO_SEC:
-        models.append(dict(model=mid.split(",")[0].strip(), name=n, provider="video", unit="USD/second",
-                           prices={k: _num(v) for k, v in zip(res, xs, strict=True) if v != "-"}))
+        key = mid.split(",")[0].strip()
+        rs = vid_sec_ratios(key, xs)
+        models.append(dict(model=key, name=n, provider="video", unit="USD/second",
+                           prices={k: _num(v) for k, v in zip(res, xs, strict=True) if v != "-"},
+                           vs_official=None if not rs else [round(min(rs), 4), round(max(rs), 4)]))
     for n, mid, *xs in VIDEO_TOK:
         p = {}
         for k, v in zip(["480p", "720p", "1080p", "4k"], xs, strict=True):
             if v != "-":
                 ref, noref = v.split("/")
                 p[k] = dict(with_reference=float(ref), without_reference=float(noref))
-        models.append(dict(model=mid, name=n, provider="video", unit="USD/1M tokens", prices=p))
+        rs = vid_tok_ratios(mid, xs)
+        models.append(dict(model=mid, name=n, provider="video", unit="USD/1M tokens", prices=p,
+                           vs_official=None if not rs else [round(min(rs), 4), round(max(rs), 4)]))
     return dict(
         website=URL,
         note="List prices in USD. Price paid = list price x group multiplier. 1 CNY buys 1 USD of credit. "

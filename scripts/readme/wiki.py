@@ -49,8 +49,8 @@ def gdisc(gid, m):
     """'vs. official' cell for a group (zh): CN models are compared per model with the official CNY price."""
     if gid == "cn-models":
         return cn_range("zh", *g.cn_span())
-    if gid == "video":   # priced in CNY: no exchange-rate gap, and no official prices recorded yet
-        return "—"
+    if gid == "video":  # compared per model with the vendor's official price
+        return cn_range("zh", *g.vid_span())
     return disc("zh", m)
 
 
@@ -211,6 +211,10 @@ def models():
     peak = ", ".join(code(m) for m, _, pk, *_ in DEEPSEEK if pk)
     tz, te = T["zh"], T["en"]
 
+    def vd(rs):
+        zh_, en_ = g.vid_cell("zh", rs), g.vid_cell("en", rs)
+        return zh_ if zh_ == en_ else f"{zh_}<br>{en_}"
+
     def vs(m, c, i, o, r):
         zh_, en_ = g.cn_disc("zh", tz, m, c, i, o, r), g.cn_disc("en", te, m, c, i, o, r)
         return zh_ if zh_ == en_ else f"{zh_}<br>{en_}"
@@ -263,13 +267,15 @@ def models():
                   vs(m, None, i, o, r)] for m, s, i, o, w, r in DOUBAO]),
         f"## {zh['video_title']} / {en['video_title']}\n",
         f"### {zh['per_sec']} / {en['per_sec']}\n",
-        g.table([h("c_model"), h("c_default"), "480p", "720p", "768p", "1080p", "2K", "4K"],
-                [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs] for n, mid, *xs in VIDEO_SEC]),
+        g.table([h("c_model"), h("c_default"), "480p", "720p", "768p", "1080p", "2K", "4K", f"{E['zh']['c_disc']} {E['en']['c_disc']}"],
+                [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs]
+                 + [vd(g.vid_sec_ratios(mid.split(",")[0].strip(), xs))] for n, mid, *xs in VIDEO_SEC]),
         f"### {zh['per_tok']} / {en['per_tok']}\n",
         f"{zh['tok_format']} / {en['tok_format']}\n",
-        g.table([h("c_model"), "480p", "720p", "1080p", "4K"],
+        g.table([h("c_model"), "480p", "720p", "1080p", "4K", f"{E['zh']['c_disc']} {E['en']['c_disc']}"],
                 [[f"{n}<br><sub>{mid}</sub>"] + [" / ".join(f"${v}" for v in x.split("/")) if x != "-" else "—"
-                                                for x in xs] for n, mid, *xs in VIDEO_TOK]),
+                                                for x in xs]
+                 + [vd(g.vid_tok_ratios(mid, xs))] for n, mid, *xs in VIDEO_TOK]),
         f"<sub>{zh['disclaimer']}<br>{en['disclaimer']}</sub>\n",
     ]
     return "\n".join(L)

@@ -82,6 +82,11 @@ def ratio(code, r):
     return f"{_g(r * 100)}%"  # materially above official: show the real figure rather than hide it
 
 
+def ratio_short(code, r):
+    """Like ratio(), but says 原价 rather than the longer 与官方价相同 — for use inside a span."""
+    return E[code]["cn_full"] if abs(r - 1) < 1e-9 else ratio(code, r)
+
+
 def cn_range(code, lo, hi):
     """Span of list price / official CNY price, each end formatted like a single row's cell."""
-    return E[code]["cn_range"].format(lo=ratio(code, lo), hi=ratio(code, hi))
+    return E[code]["cn_range"].format(lo=ratio_short(code, lo), hi=ratio_short(code, hi))

@@ -57,7 +57,7 @@ FastAIToken Қытайдың және әлемнің жетекші үлкен �
 | Claude Max корпоративтік желісі | 1.9x | ≈ 28.5% |
 | Gemini Chat / Coding | 0.8x | ≈ 12.0% |
 | Қытай модельдері – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | ≈ 50% – Негізгі баға (модельге байланысты) |
-| Бейне генерациялау – seedance/h3 | 1x | — |
+| Бейне генерациялау – seedance/h3 | 1x | ≈ 55% – Негізгі баға (модельге байланысты) |
 
 ## OpenAI
 
@@ -186,50 +186,50 @@ Gemini 3.8 Flash / Gemini 4 Argon / Carbon / Hydrogen / Neon қолдау көр
 
 ## Бейне модельдері
 
-33 модель, соның ішінде Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0. «Бейне генерациялау – seedance/h3» тобы, коэффициент **1x**.
+33 модель, соның ішінде Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0. «Бейне генерациялау – seedance/h3» тобы, коэффициент **1x**. Ресми бағадан = баға ÷ өндірушінің ресми бағасы (АҚШ долларымен бағаланатын жеткізушілер бағам бойынша аударылады); салыстыруға келетін ресми бағасы жоқ жолдар — деп белгіленген.
 
 ### Секундтық төлем (USD / секунд)
 
-| Модель | Әдепкі | 480p | 720p | 768p | 1080p | 2K | 4K |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| auto-video-hd<br><sub>auto-video-hd, ll2-auto-hd</sub> | — | — | $0.0001 | — | $0.0001 | $0.0001 | — |
-| HappyWan Prime<br><sub>happywan-prime-time</sub> | — | $0.45 | $0.90 | — | $1.80 | — | — |
-| HappyWan<br><sub>happywan-time</sub> | — | $0.30 | $0.60 | — | $1.20 | — | — |
-| H-Seedance 2.0 Lite<br><sub>hseedance-2.0-lite-time</sub> | — | $0.297 | — | $0.375 | $0.50 | $0.625 | $0.75 |
-| H-Seedance 2.0 Pro Fast<br><sub>hseedance-2.0-pro-fast-time</sub> | — | $0.335 | $0.645 | $0.645 | $1.40 | $1.54 | $1.694 |
-| H-Seedance 2.0 Pro Mini<br><sub>hseedance-2.0-pro-mini-time</sub> | — | $0.209 | $0.412 | $0.412 | $0.90 | $0.99 | $1.089 |
-| H-Seedance 2.0 Pro<br><sub>hseedance-2.0-pro-time</sub> | — | $0.416 | $0.795 | $0.795 | $1.73 | $4.30 | $4.90 |
-| H-Seedance 2.5 Pro<br><sub>hseedance-2.5-pro-time</sub> | — | $0.606 | $1.188 | $1.188 | $2.587 | $6.37 | $7.007 |
-| Kling 2.5<br><sub>kling-2.5-time</sub> | — | — | $0.30 | — | $0.50 | — | — |
-| Kling 3.0 有声<br><sub>kling-3.0-audio-time</sub> | — | — | $0.90 | — | $1.20 | — | — |
-| Kling 3.0<br><sub>kling-3.0-time</sub> | — | — | $0.60 | — | $0.80 | — | — |
-| Kling 4.0<br><sub>kling-4.0-time</sub> | — | — | $1.00 | — | $1.50 | — | — |
-| MAGI-2<br><sub>magi-2-time</sub> | — | — | — | — | $0.50 | — | — |
-| MH-Seedance 2.0 Fast<br><sub>mhseedance-2.0-fast-time</sub> | — | $0.273 | $0.325 | — | — | — | — |
-| MH-Seedance 2.0 Mini<br><sub>mhseedance-2.0-mini-time</sub> | — | $0.195 | $0.195 | — | — | — | — |
-| MH-Seedance 2.0<br><sub>mhseedance-2.0-time</sub> | — | $0.455 | $0.455 | — | $1.56 | — | $3.25 |
-| MH-Seedance 2.5 Flash<br><sub>mhseedance-2.5-flash-time</sub> | — | $0.286 | $0.481 | — | — | — | — |
-| MH-Seedance 2.5<br><sub>mhseedance-2.5-time</sub> | — | $0.468 | $0.507 | — | $1.625 | — | — |
-| MiniMax H3<br><sub>minimax-h3-time</sub> | — | — | — | $0.07 | $0.08 | — | — |
-| MZ-Seedance 2.0 Fast<br><sub>mzseedance-2.0-fast-time</sub> | — | $0.40 | $0.80 | — | — | — | — |
-| MZ-Seedance 2.0 Mini<br><sub>mzseedance-2.0-mini-time</sub> | — | $0.30 | $0.50 | — | — | — | — |
-| Seedance 2.0 Fast / Seedance 2.0<br><sub>seedance-2.0-fast-time</sub> | — | $0.45 | $0.59 | — | $0.70 | — | — |
-| Veo 3.1<br><sub>veo3.1-time</sub> | $0.14 | — | — | — | — | — | — |
-| Wan 3.0 Video Prime<br><sub>wan-3.0-prime-time</sub> | — | $0.2925 | $0.585 | — | $1.17 | — | — |
-| Wan 3.0 Video<br><sub>wan-3.0-time</sub> | — | $0.165 | $0.33 | — | $0.66 | — | — |
+| Модель | Әдепкі | 480p | 720p | 768p | 1080p | 2K | 4K | Ресми бағадан |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| auto-video-hd<br><sub>auto-video-hd, ll2-auto-hd</sub> | — | — | $0.0001 | — | $0.0001 | $0.0001 | — | — |
+| HappyWan Prime<br><sub>happywan-prime-time</sub> | — | $0.45 | $0.90 | — | $1.80 | — | — | Негізгі баға |
+| HappyWan<br><sub>happywan-time</sub> | — | $0.30 | $0.60 | — | $1.20 | — | — | Негізгі баға |
+| H-Seedance 2.0 Lite<br><sub>hseedance-2.0-lite-time</sub> | — | $0.297 | — | $0.375 | $0.50 | $0.625 | $0.75 | — |
+| H-Seedance 2.0 Pro Fast<br><sub>hseedance-2.0-pro-fast-time</sub> | — | $0.335 | $0.645 | $0.645 | $1.40 | $1.54 | $1.694 | — |
+| H-Seedance 2.0 Pro Mini<br><sub>hseedance-2.0-pro-mini-time</sub> | — | $0.209 | $0.412 | $0.412 | $0.90 | $0.99 | $1.089 | — |
+| H-Seedance 2.0 Pro<br><sub>hseedance-2.0-pro-time</sub> | — | $0.416 | $0.795 | $0.795 | $1.73 | $4.30 | $4.90 | — |
+| H-Seedance 2.5 Pro<br><sub>hseedance-2.5-pro-time</sub> | — | $0.606 | $1.188 | $1.188 | $2.587 | $6.37 | $7.007 | — |
+| Kling 2.5<br><sub>kling-2.5-time</sub> | — | — | $0.30 | — | $0.50 | — | — | Негізгі баға |
+| Kling 3.0 有声<br><sub>kling-3.0-audio-time</sub> | — | — | $0.90 | — | $1.20 | — | — | Негізгі баға |
+| Kling 3.0<br><sub>kling-3.0-time</sub> | — | — | $0.60 | — | $0.80 | — | — | Негізгі баға |
+| Kling 4.0<br><sub>kling-4.0-time</sub> | — | — | $1.00 | — | $1.50 | — | — | Негізгі баға |
+| MAGI-2<br><sub>magi-2-time</sub> | — | — | — | — | $0.50 | — | — | 93.7% |
+| MH-Seedance 2.0 Fast<br><sub>mhseedance-2.0-fast-time</sub> | — | $0.273 | $0.325 | — | — | — | — | — |
+| MH-Seedance 2.0 Mini<br><sub>mhseedance-2.0-mini-time</sub> | — | $0.195 | $0.195 | — | — | — | — | — |
+| MH-Seedance 2.0<br><sub>mhseedance-2.0-time</sub> | — | $0.455 | $0.455 | — | $1.56 | — | $3.25 | — |
+| MH-Seedance 2.5 Flash<br><sub>mhseedance-2.5-flash-time</sub> | — | $0.286 | $0.481 | — | — | — | — | — |
+| MH-Seedance 2.5<br><sub>mhseedance-2.5-time</sub> | — | $0.468 | $0.507 | — | $1.625 | — | — | — |
+| MiniMax H3<br><sub>minimax-h3-time</sub> | — | — | — | $0.07 | $0.08 | — | — | — |
+| MZ-Seedance 2.0 Fast<br><sub>mzseedance-2.0-fast-time</sub> | — | $0.40 | $0.80 | — | — | — | — | — |
+| MZ-Seedance 2.0 Mini<br><sub>mzseedance-2.0-mini-time</sub> | — | $0.30 | $0.50 | — | — | — | — | — |
+| Seedance 2.0 Fast / Seedance 2.0<br><sub>seedance-2.0-fast-time</sub> | — | $0.45 | $0.59 | — | $0.70 | — | — | — |
+| Veo 3.1<br><sub>veo3.1-time</sub> | $0.14 | — | — | — | — | — | — | — |
+| Wan 3.0 Video Prime<br><sub>wan-3.0-prime-time</sub> | — | $0.2925 | $0.585 | — | $1.17 | — | — | 65% |
+| Wan 3.0 Video<br><sub>wan-3.0-time</sub> | — | $0.165 | $0.33 | — | $0.66 | — | — | 55% |
 
 ### Токендік төлем (USD / 1M токен)
 
 Формат: `бейне үлгісімен / үлгісіз`
 
-| Модель | 480p | 720p | 1080p | 4K |
-| :--- | ---: | ---: | ---: | ---: |
-| Seedance 2.0 Mini<br><sub>seedance-2.0-mini-token</sub> | $12.60 / $20.70 | $12.60 / $20.70 | $13.95 / $22.95 | — |
-| Seedance 2.0 Fast<br><sub>seedance-2.0-fast-token</sub> | $19.80 / $33.30 | $19.80 / $33.30 | $22.05 / $37.80 | — |
-| Seedance 2.0 Pro<br><sub>seedance-2.0-pro-token</sub> | $25.20 / $41.40 | $25.20 / $41.40 | $27.90 / $45.90 | $14.40 / $23.40 |
-| Seedance 2.0<br><sub>seedance-2.0-token</sub> | $28.00 / $46.00 | $28.00 / $46.00 | $31.00 / $51.00 | $16.00 / $26.00 |
-| Seedance 2.5 Pro<br><sub>seedance-2.5-pro-token</sub> | — | $37.80 / $63.00 | $41.85 / $69.30 | — |
-| Seedance 2.5<br><sub>seedance-2.5-token</sub> | $42.00 / $70.00 | $42.00 / $70.00 | $33.12 / $55.44 | — |
+| Модель | 480p | 720p | 1080p | 4K | Ресми бағадан |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Seedance 2.0 Mini<br><sub>seedance-2.0-mini-token</sub> | $12.60 / $20.70 | $12.60 / $20.70 | $13.95 / $22.95 | — | 90% |
+| Seedance 2.0 Fast<br><sub>seedance-2.0-fast-token</sub> | $19.80 / $33.30 | $19.80 / $33.30 | $22.05 / $37.80 | — | 90% |
+| Seedance 2.0 Pro<br><sub>seedance-2.0-pro-token</sub> | $25.20 / $41.40 | $25.20 / $41.40 | $27.90 / $45.90 | $14.40 / $23.40 | 90% |
+| Seedance 2.0<br><sub>seedance-2.0-token</sub> | $28.00 / $46.00 | $28.00 / $46.00 | $31.00 / $51.00 | $16.00 / $26.00 | Негізгі баға |
+| Seedance 2.5 Pro<br><sub>seedance-2.5-pro-token</sub> | — | $37.80 / $63.00 | $41.85 / $69.30 | — | 90.98% |
+| Seedance 2.5<br><sub>seedance-2.5-token</sub> | $42.00 / $70.00 | $42.00 / $70.00 | $33.12 / $55.44 | — | 72% – Негізгі баға |
 
 ## Жылдам бастау
 

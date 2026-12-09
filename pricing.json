@@ -94,7 +94,11 @@
       "provider": "video",
       "multiplier": 1,
       "tags": [],
-      "vs_official_price": null
+      "vs_official_price": null,
+      "vs_official_price_range": [
+        0.55,
+        1.0
+      ]
     }
   ],
   "models": [
@@ -845,7 +849,8 @@
         "720p": 0.0001,
         "1080p": 0.0001,
         "2k": 0.0001
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "happywan-prime-time",
@@ -856,7 +861,11 @@
         "480p": 0.45,
         "720p": 0.9,
         "1080p": 1.8
-      }
+      },
+      "vs_official": [
+        1.0,
+        1.0
+      ]
     },
     {
       "model": "happywan-time",
@@ -867,7 +876,11 @@
         "480p": 0.3,
         "720p": 0.6,
         "1080p": 1.2
-      }
+      },
+      "vs_official": [
+        1.0,
+        1.0
+      ]
     },
     {
       "model": "hseedance-2.0-lite-time",
@@ -880,7 +893,8 @@
         "1080p": 0.5,
         "2k": 0.625,
         "4k": 0.75
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "hseedance-2.0-pro-fast-time",
@@ -894,7 +908,8 @@
         "1080p": 1.4,
         "2k": 1.54,
         "4k": 1.694
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "hseedance-2.0-pro-mini-time",
@@ -908,7 +923,8 @@
         "1080p": 0.9,
         "2k": 0.99,
         "4k": 1.089
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "hseedance-2.0-pro-time",
@@ -922,7 +938,8 @@
         "1080p": 1.73,
         "2k": 4.3,
         "4k": 4.9
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "hseedance-2.5-pro-time",
@@ -936,7 +953,8 @@
         "1080p": 2.587,
         "2k": 6.37,
         "4k": 7.007
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "kling-2.5-time",
@@ -946,7 +964,11 @@
       "prices": {
         "720p": 0.3,
         "1080p": 0.5
-      }
+      },
+      "vs_official": [
+        1.0,
+        1.0
+      ]
     },
     {
       "model": "kling-3.0-audio-time",
@@ -956,7 +978,11 @@
       "prices": {
         "720p": 0.9,
         "1080p": 1.2
-      }
+      },
+      "vs_official": [
+        1.0,
+        1.0
+      ]
     },
     {
       "model": "kling-3.0-time",
@@ -966,7 +992,11 @@
       "prices": {
         "720p": 0.6,
         "1080p": 0.8
-      }
+      },
+      "vs_official": [
+        1.0,
+        1.0
+      ]
     },
     {
       "model": "kling-4.0-time",
@@ -976,7 +1006,11 @@
       "prices": {
         "720p": 1.0,
         "1080p": 1.5
-      }
+      },
+      "vs_official": [
+        1.0,
+        1.0
+      ]
     },
     {
       "model": "magi-2-time",
@@ -985,7 +1019,11 @@
       "unit": "USD/second",
       "prices": {
         "1080p": 0.5
-      }
+      },
+      "vs_official": [
+        0.937,
+        0.937
+      ]
     },
     {
       "model": "mhseedance-2.0-fast-time",
@@ -995,7 +1033,8 @@
       "prices": {
         "480p": 0.273,
         "720p": 0.325
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "mhseedance-2.0-mini-time",
@@ -1005,7 +1044,8 @@
       "prices": {
         "480p": 0.195,
         "720p": 0.195
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "mhseedance-2.0-time",
@@ -1017,7 +1057,8 @@
         "720p": 0.455,
         "1080p": 1.56,
         "4k": 3.25
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "mhseedance-2.5-flash-time",
@@ -1027,7 +1068,8 @@
       "prices": {
         "480p": 0.286,
         "720p": 0.481
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "mhseedance-2.5-time",
@@ -1038,7 +1080,8 @@
         "480p": 0.468,
         "720p": 0.507,
         "1080p": 1.625
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "minimax-h3-time",
@@ -1048,7 +1091,8 @@
       "prices": {
         "768p": 0.07,
         "1080p": 0.08
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "mzseedance-2.0-fast-time",
@@ -1058,7 +1102,8 @@
       "prices": {
         "480p": 0.4,
         "720p": 0.8
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "mzseedance-2.0-mini-time",
@@ -1068,7 +1113,8 @@
       "prices": {
         "480p": 0.3,
         "720p": 0.5
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "seedance-2.0-fast-time",
@@ -1079,7 +1125,8 @@
         "480p": 0.45,
         "720p": 0.59,
         "1080p": 0.7
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "veo3.1-time",
@@ -1088,7 +1135,8 @@
       "unit": "USD/second",
       "prices": {
         "default": 0.14
-      }
+      },
+      "vs_official": null
     },
     {
       "model": "wan-3.0-prime-time",
@@ -1099,7 +1147,11 @@
         "480p": 0.2925,
         "720p": 0.585,
         "1080p": 1.17
-      }
+      },
+      "vs_official": [
+        0.65,
+        0.65
+      ]
     },
     {
       "model": "wan-3.0-time",
@@ -1110,7 +1162,11 @@
         "480p": 0.165,
         "720p": 0.33,
         "1080p": 0.66
-      }
+      },
+      "vs_official": [
+        0.55,
+        0.55
+      ]
     },
     {
       "model": "seedance-2.0-mini-token",
@@ -1130,7 +1186,11 @@
           "with_reference": 13.95,
           "without_reference": 22.95
         }
-      }
+      },
+      "vs_official": [
+        0.9,
+        0.9
+      ]
     },
     {
       "model": "seedance-2.0-fast-token",
@@ -1150,7 +1210,11 @@
           "with_reference": 22.05,
           "without_reference": 37.8
         }
-      }
+      },
+      "vs_official": [
+        0.9,
+        0.9
+      ]
     },
     {
       "model": "seedance-2.0-pro-token",
@@ -1174,7 +1238,11 @@
           "with_reference": 14.4,
           "without_reference": 23.4
         }
-      }
+      },
+      "vs_official": [
+        0.9,
+        0.9
+      ]
     },
     {
       "model": "seedance-2.0-token",
@@ -1198,7 +1266,11 @@
           "with_reference": 16.0,
           "without_reference": 26.0
         }
-      }
+      },
+      "vs_official": [
+        1.0,
+        1.0
+      ]
     },
     {
       "model": "seedance-2.5-pro-token",
@@ -1214,7 +1286,11 @@
           "with_reference": 41.85,
           "without_reference": 69.3
         }
-      }
+      },
+      "vs_official": [
+        0.9,
+        0.9098
+      ]
     },
     {
       "model": "seedance-2.5-token",
@@ -1234,7 +1310,11 @@
           "with_reference": 33.12,
           "without_reference": 55.44
         }
-      }
+      },
+      "vs_official": [
+        0.72,
+        1.0
+      ]
     }
   ]
 }

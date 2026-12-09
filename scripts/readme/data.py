@@ -111,6 +111,37 @@ OFFICIAL_CNY = {
     ("doubao-seed-2-1-pro", None): ("6.00", "30.00", "1.20"),
 }
 
+# Vendor official prices for the per-second video table, as (currency, {resolution: price per second}),
+# verified against each vendor's own pricing page (2026-12). CNY vendors compare directly, because 1 CNY buys
+# 1 USD of credit; a USD-priced upstream (Sand AI, Google) must be multiplied by RATE first. Rows absent here
+# have no comparable official price: the per-second Seedance variants (the vendor only bills Seedance by token
+# and publishes per-second figures as worked examples for one clip length), auto-video-hd (a router, priced at
+# a nominal $0.0001), minimax-h3 (768p comes out at 14% of official and 1080p is not an official tier) and
+# veo3.1 (Google prints the unit as "/ 1 count", not per second).
+OFFICIAL_VIDEO_SEC = {
+    "happywan-time": ("CNY", {"480p": "0.30", "720p": "0.60", "1080p": "1.20"}),
+    "happywan-prime-time": ("CNY", {"480p": "0.45", "720p": "0.90", "1080p": "1.80"}),
+    "kling-2.5-time": ("CNY", {"720p": "0.30", "1080p": "0.50"}),
+    "kling-3.0-time": ("CNY", {"720p": "0.60", "1080p": "0.80"}),
+    "kling-3.0-audio-time": ("CNY", {"720p": "0.90", "1080p": "1.20"}),
+    "kling-4.0-time": ("CNY", {"720p": "1.00", "1080p": "1.50"}),
+    "wan-3.0-time": ("CNY", {"480p": "0.30", "720p": "0.60", "1080p": "1.20"}),
+    "wan-3.0-prime-time": ("CNY", {"480p": "0.45", "720p": "0.90", "1080p": "1.80"}),
+    "magi-2-time": ("USD", {"1080p": "0.08"}),
+}
+
+# Same for the per-token table: official CNY per 1M tokens as (input with video, input without video),
+# matching our own (list, no-reference) pair. The vendor lists no "Pro" model, so those two rows are
+# compared with the same-generation base model. The official 4K per-token rate really is below 1080p.
+OFFICIAL_VIDEO_TOK = {
+    "seedance-2.0-token": {"480p": ("28", "46"), "720p": ("28", "46"), "1080p": ("31", "51"), "4k": ("16", "26")},
+    "seedance-2.0-fast-token": {"480p": ("22", "37"), "720p": ("22", "37")},
+    "seedance-2.0-mini-token": {"480p": ("14", "23"), "720p": ("14", "23")},
+    "seedance-2.5-token": {"480p": ("42", "70"), "720p": ("42", "70"), "1080p": ("46", "77"), "4k": ("19", "31")},
+    "seedance-2.0-pro-token": {"480p": ("28", "46"), "720p": ("28", "46"), "1080p": ("31", "51"), "4k": ("16", "26")},
+    "seedance-2.5-pro-token": {"720p": ("42", "70"), "1080p": ("46", "77")},
+}
+
 # (name, model id, default, 480p, 720p, 768p, 1080p, 2k, 4k)
 VIDEO_SEC = [
     ("auto-video-hd", "auto-video-hd, ll2-auto-hd", "-", "-", "0.0001", "-", "0.0001", "0.0001", "-"),
