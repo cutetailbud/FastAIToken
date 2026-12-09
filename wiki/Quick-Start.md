@@ -19,7 +19,7 @@ All examples read their settings from environment variables. Never hard-code a k
 | :--- | :--- |
 | `FASTAITOKEN_API_KEY` | 控制台创建的 API Key / API key from the console |
 | `FASTAITOKEN_BASE_URL` | 控制台显示的 Base URL / Base URL shown in the console |
-| `FASTAITOKEN_MODEL` | 可选，默认 `gpt-5.5` / Optional, defaults to `gpt-5.5` |
+| `FASTAITOKEN_MODEL` | 可选，默认 `gpt-6-astra` / Optional, defaults to `gpt-6-astra` |
 
 ```bash
 export FASTAITOKEN_API_KEY=sk-...
@@ -40,7 +40,7 @@ client = OpenAI(
 )
 
 resp = client.chat.completions.create(
-    model="gpt-5.5",
+    model="gpt-6-astra",
     messages=[{"role": "user", "content": "你好！Hello!"}],
 )
 print(resp.choices[0].message.content)
@@ -57,7 +57,7 @@ const client = new OpenAI({
 });
 
 const resp = await client.chat.completions.create({
-  model: "gpt-5.5",
+  model: "gpt-6-astra",
   messages: [{ role: "user", content: "你好！Hello!" }],
 });
 console.log(resp.choices[0].message.content);
@@ -69,7 +69,7 @@ console.log(resp.choices[0].message.content);
 curl -sS "${FASTAITOKEN_BASE_URL%/}/chat/completions" \
   -H "Authorization: Bearer ${FASTAITOKEN_API_KEY}" \
   -H "Content-Type: application/json" \
-  -d '{"model": "gpt-5.5", "messages": [{"role": "user", "content": "Hello!"}]}'
+  -d '{"model": "gpt-6-astra", "messages": [{"role": "user", "content": "Hello!"}]}'
 ```
 
 完整可运行的示例（含流式输出）见 [examples/](https://github.com/cutetailbud/FastAIToken/tree/master/examples)。

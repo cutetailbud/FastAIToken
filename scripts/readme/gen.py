@@ -55,6 +55,7 @@ def cn_rows():
     rows = [(m, None, i, o, r) for m, _, _, i, o, _, r in DEEPSEEK]
     rows += [(m, c, i, o, r) for m, c, i, o, _, r in GLM]
     rows += [(m, None, i, o, r) for m, i, o, _, _, r in KIMI]
+    rows += [(m, None, i, o, r) for m, _, i, o, _, _, r in QWEN]
     rows += [(m, None, i, o, r) for m, _, i, o, _, r in DOUBAO]
     return rows
 
@@ -128,7 +129,7 @@ def render(lc):
     a(table([t["c_group"], t["c_mult"], t["c_disc"]], [[n, f"{m}x", cn_cell if r is None else disc(lc, m, r)] for n, m, r in [
         (G["oai_welfare"], 0.06, RATE), (G["oai_std"], 0.2, RATE), (G["oai_backup"], 0.25, RATE),
         (G["oai_pro"], 0.3, RATE), (G["oai_ent"], 0.5, RATE), (G["cl_max"], 1.5, RATE), (G["cl_ent"], 1.9, RATE),
-        (t["gem"], 0.3, RATE), (t["cn"], 1, None), (t["vid"], 1, RATE)]]))
+        (t["gem"], 0.8, RATE), (t["cn"], 1, None), (t["vid"], 1, RATE)]]))
 
     gh = [t["c_group"], t["c_mult"], t["c_disc"], t["c_tags"]]
     ga = "lrrl"
@@ -171,7 +172,7 @@ def render(lc):
     a(f"## {t['cn_title']}\n")
     a(t["cn_desc"] + "\n")
     a(t["cn_fx"].format(date=OFFICIAL_AS_OF) + "\n")
-    a("### DeepSeek\n")
+    a("### DeepSeek / Hunyuan / MiniMax / StepFun\n")
     colon = "：" if lc in ("zh", "ja") else ": "
     a(f"> {t['ds_peak']}{colon}" + ", ".join(code(m) for m, _, pk, *_ in DEEPSEEK if pk) + "\n")
     cnh = [t["c_model"], t["c_in"], t["c_out"], t["c_cw"], t["c_cr"], t["c_disc"]]
@@ -187,6 +188,11 @@ def render(lc):
     a(table(cnh,
             [[code(m), d(i), d(o), d(w) + f"<br><sub>{t['h1']}: {d(w1)}</sub>", d(r),
               cn_disc(lc, t, m, None, i, o, r)] for m, i, o, w, w1, r in KIMI]))
+    a(f"### {t['qwen_title']}\n")
+    a(table(cnh,
+            [[code(m) + (f"<br><sub>{t['same']}: {s}</sub>" if s else ""), d(i), d(o),
+              d(w) + (f"<br><sub>{t['h1']}: {d(w1)}</sub>" if w1 else ""), d(r),
+              cn_disc(lc, t, m, None, i, o, r)] for m, s, i, o, w, w1, r in QWEN]))
     a(f"### {t['doubao_title']}\n")
     a(table(cnh,
             [[code(m) + (f"<br><sub>{t['same']}: {s}</sub>" if s else ""), d(i), d(o), d(w), d(r),
@@ -217,7 +223,7 @@ def render(lc):
     a("```python\nfrom openai import OpenAI\n\nclient = OpenAI(\n"
       f"    api_key=\"sk-xxxxxxxx\",  # {t['code_key']}\n"
       f"    base_url=\"{t['code_base']}\",\n)\n\n"
-      "resp = client.chat.completions.create(\n    model=\"gpt-5.5\",\n"
+      "resp = client.chat.completions.create(\n    model=\"gpt-6-astra\",\n"
       f"    messages=[{{\"role\": \"user\", \"content\": \"{t['code_hello']}\"}}],\n)\n"
       "print(resp.choices[0].message.content)\n```\n")
     a("[examples/](./examples) · [pricing.json](./pricing.json) · [CHANGELOG](./CHANGELOG.md) · "
@@ -245,6 +251,14 @@ def _pair(s):
     return None if s == "-" else float(s.split("/")[1])
 
 
+def _cl_same(m, s):
+    """'claude-opus-4-7 / 4-8 / 5' -> full model ids, reusing the family prefix of m."""
+    if s == "—":
+        return []
+    pre = "-".join(m.split("-")[:2]) + "-"
+    return [x if x.startswith("claude-") else pre + x for x in (y.strip() for y in s.split("/"))]
+
+
 def pricing():
     """Machine-readable pricing (list prices, USD). Price paid = list price x group multiplier."""
     groups = [
@@ -255,7 +269,7 @@ def pricing():
         dict(id="openai-pro-enterprise", provider="openai", multiplier=0.5, tags=["exclusive", "sla"]),
         dict(id="claude-max", provider="anthropic", multiplier=1.5, tags=["lowest"]),
         dict(id="claude-max-enterprise", provider="anthropic", multiplier=1.9, tags=["exclusive", "sla"]),
-        dict(id="gemini-chat-coding", provider="google", multiplier=0.3, tags=[]),
+        dict(id="gemini-chat-coding", provider="google", multiplier=0.8, tags=[]),
         dict(id="cn-models", provider="cn", multiplier=1, tags=["dynamic-discount"]),
         dict(id="video", provider="video", multiplier=1, tags=[]),
     ]
@@ -271,27 +285,30 @@ def pricing():
 
     models = []
     for m, c, i, o, w, r in OAI:
-        for name in m.split(" / ") if " / " in m else [m]:
-            name = name if name.startswith("gpt-") else "gpt-5.6-" + name
+        for name in m.split(" / "):  # "a / b" means b is priced the same as a
             models.append(tok(name, "openai", _pair(i), _pair(o), _pair(w), _pair(r),
                               context=None if c == "—" else c))
     for m, s, i, o, w, r in CLAUDE:
         models.append(tok(m, "anthropic", _pair(i), _pair(o), _pair(w), _pair(r),
-                          same_price=[] if s == "—" else [x.strip() for x in s.split("/")]))
+                          same_price=_cl_same(m, s)))
     for m, i, o, r in GEMINI:
         models.append(tok(m, "google", _pair(i), _pair(o), None, _pair(r)))
     def aliases(s):
         return [x.strip() for x in s.split(",")] if s else []
 
+    cn_vendor = {"deepseek": "deepseek", "minimax": "minimax", "step": "stepfun", "hy": "tencent"}
     for m, s, pk, i, o, w, r in DEEPSEEK:
-        models.append(tok(m, "deepseek" if m.startswith("deepseek") else "tencent",
-                          _num(i), _num(o), _num(w), _num(r), same_price=aliases(s),
+        vendor = next(v for k, v in cn_vendor.items() if m.startswith(k))
+        models.append(tok(m, vendor, _num(i), _num(o), _num(w), _num(r), same_price=aliases(s),
                           peak="weekdays 09:00-12:00, 14:00-18:00 GMT+8 x2" if pk else None))
     for m, c, i, o, w, r in GLM:
         models.append(tok(m, "zhipu", _num(i), _num(o), _num(w), _num(r),
                           condition={"lt": "input<32K", "ge": "input>=32K"}.get(c)))
     for m, i, o, w, w1, r in KIMI:
         models.append(tok(m, "moonshot", _num(i), _num(o), _num(w), _num(r), cache_write_1h=_num(w1)))
+    for m, s, i, o, w, w1, r in QWEN:
+        models.append(tok(m, "alibaba", _num(i), _num(o), _num(w), _num(r), same_price=aliases(s),
+                          cache_write_1h=_num(w1) if w1 else None))
     for m, s, i, o, w, r in DOUBAO:
         models.append(tok(m, "bytedance", _num(i), _num(o), _num(w), _num(r), same_price=aliases(s)))
     for x in models:

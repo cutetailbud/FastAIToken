@@ -9,7 +9,7 @@ FastAIToken is OpenAI-compatible, so the official OpenAI SDKs work as-is.
 | :--- | :--- |
 | `FASTAITOKEN_API_KEY` | 控制台创建的 API Key / API key from the console |
 | `FASTAITOKEN_BASE_URL` | 控制台显示的 Base URL / Base URL shown in the console |
-| `FASTAITOKEN_MODEL` | 可选，默认 `gpt-5.5` / Optional, defaults to `gpt-5.5` |
+| `FASTAITOKEN_MODEL` | 可选，默认 `gpt-6-astra` / Optional, defaults to `gpt-6-astra` |
 
 | 语言 Language | 文件 File | 运行 Run |
 | :--- | :--- | :--- |

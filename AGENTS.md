@@ -33,7 +33,7 @@ python scripts/readme/gen.py . --check    # what CI runs
 
 - Prices are USD per 1M tokens unless the unit says otherwise (video: USD per second).
 - In `data.py`, `"a/b"` means `discounted/list`; `"-"` means not applicable.
-- Discounted price must equal list price × group multiplier (OpenAI Pro line 0.3, Claude Max 1.5, Gemini 0.3). Tests enforce this.
+- Discounted price must equal list price × group multiplier (OpenAI Pro line 0.3, Claude Max 1.5, Gemini 0.8). Tests enforce this.
 - Users pay 1 CNY per 1 USD of credit; `RATE` in `extra.py` is only used to estimate the discount vs. official prices.
 - Chinese models are priced in CNY, so `RATE` does not apply: their discount is list price ÷ the vendor's official CNY price (`OFFICIAL_CNY` in `data.py`, one entry per table row). Update it together with the prices.
 

@@ -36,7 +36,7 @@ class PriceMath(unittest.TestCase):
         self.check(data.CLAUDE, 2, 1.5)
 
     def test_gemini(self):
-        self.check(data.GEMINI, 1, 0.3)
+        self.check(data.GEMINI, 1, 0.8)
 
     def test_cn_models_compare_with_official_cny_price(self):
         """CN models are priced in CNY: no exchange rate, every row has an official CNY price to compare with."""
@@ -44,7 +44,9 @@ class PriceMath(unittest.TestCase):
             self.assertIn((m, c), data.OFFICIAL_CNY, f"{m} ({c}) has no official CNY price")
         self.assertEqual(len(gen.cn_rows()), len(data.OFFICIAL_CNY))
         lo, hi = gen.cn_span()
-        self.assertTrue(0 < lo <= hi <= 1, (lo, hi))
+        # Most rows sit below the vendor's official price, but not all: our deepseek-v4-pro is flat
+        # while the vendor doubles at peak (140% off-peak), and minimax-m4 lists at 105%.
+        self.assertTrue(0.1 <= lo <= hi <= 2, (lo, hi))
 
 
 class Translations(unittest.TestCase):
@@ -115,7 +117,7 @@ class Wiki(unittest.TestCase):
 
     def test_every_model_is_listed(self):
         text = self.pages["wiki/Models-and-Pricing.md"]
-        for rows in (data.OAI, data.CLAUDE, data.GEMINI, data.DEEPSEEK, data.GLM):
+        for rows in (data.OAI, data.CLAUDE, data.GEMINI, data.DEEPSEEK, data.GLM, data.QWEN):
             for r in rows:
                 self.assertIn(f"`{r[0]}`", text)
         for r in data.VIDEO_SEC + data.VIDEO_TOK:

@@ -38,38 +38,38 @@ FastAIToken은 국내외 주요 대규모 언어 모델과 동영상 생성 모�
 
 아래 가격 단위는 **달러 / 100만 tokens**(초 단위 동영상 제외)이며, 표기는 `실제 결제가 (정가)`입니다. 가격은 수시로 변경될 수 있으며 **공식 사이트의 실시간 가격이 우선합니다**.
 
-**공식가 대비 얼마나 저렴한가요?** 공식가는 달러 기준이지만 본 플랫폼은 **1위안 = 1달러 크레딧**이며, 사용 시 그룹 배율을 곱합니다. 1달러 ≈ 7.1위안 기준:
+**공식가 대비 얼마나 저렴한가요?** 공식가는 달러 기준이지만 본 플랫폼은 **1위안 = 1달러 크레딧**이며, 사용 시 그룹 배율을 곱합니다. 1달러 ≈ 6.67위안 기준:
 
-**실제 비용 ≈ 공식가 × 배율 ÷ 7.1**
+**실제 비용 ≈ 공식가 × 배율 ÷ 6.67**
 
-예: 0.3x 그룹은 0.3 ÷ 7.1 ≈ 공식가의 **4.2%**.
+예: 0.3x 그룹은 0.3 ÷ 6.67 ≈ 공식가의 **4.5%**.
 
 ### 그룹별 실질 할인율
 
 | 그룹 | 배율 | 공식가 대비 |
 | :--- | ---: | ---: |
-| OpenAI 혜택 그룹 | 0.06x | ≈ 0.85% |
-| OpenAI 일반 그룹 | 0.2x | ≈ 2.8% |
-| OpenAI 예비 채널 | 0.25x | ≈ 3.5% |
-| OpenAI Pro 라인 | 0.3x | ≈ 4.2% |
-| OpenAI Pro 기업 라인 | 0.5x | ≈ 7.0% |
-| Claude Max 그룹 | 1.5x | ≈ 21.1% |
-| Claude Max 기업 라인 | 1.9x | ≈ 26.8% |
-| Gemini Chat / Coding | 0.3x | ≈ 4.2% |
-| 중국 모델 - DeepSeek / GLM (Kimi / Doubao 포함) | 1x | 공식가의 약 50–100% (모델별 상이) |
-| 동영상 생성 - seedance/h3 | 1x | ≈ 14.1% |
+| OpenAI 혜택 그룹 | 0.06x | ≈ 0.90% |
+| OpenAI 일반 그룹 | 0.2x | ≈ 3.0% |
+| OpenAI 예비 채널 | 0.25x | ≈ 3.7% |
+| OpenAI Pro 라인 | 0.3x | ≈ 4.5% |
+| OpenAI Pro 기업 라인 | 0.5x | ≈ 7.5% |
+| Claude Max 그룹 | 1.5x | ≈ 22.5% |
+| Claude Max 기업 라인 | 1.9x | ≈ 28.5% |
+| Gemini Chat / Coding | 0.8x | ≈ 12.0% |
+| 중국 모델 - DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | 공식가의 약 50% – 140% (모델별 상이) |
+| 동영상 생성 - seedance/h3 | 1x | ≈ 15.0% |
 
 ## OpenAI
 
-총 10개 모델, 5개 그룹:
+총 12개 모델, 5개 그룹:
 
 | 그룹 | 배율 | 공식가 대비 | 태그 |
 | :--- | ---: | ---: | :--- |
-| OpenAI 혜택 그룹 | 0.06x | ≈ 0.85% | 최저가 · 기간 한정 |
-| OpenAI 일반 그룹 | 0.2x | ≈ 2.8% | 기간 한정 |
-| OpenAI 예비 채널 | 0.25x | ≈ 3.5% | 기간 한정 |
-| OpenAI Pro 라인 | 0.3x | ≈ 4.2% | 기간 한정 |
-| OpenAI Pro 기업 라인 | 0.5x | ≈ 7.0% | 전용 · SLA |
+| OpenAI 혜택 그룹 | 0.06x | ≈ 0.90% | 최저가 · 기간 한정 |
+| OpenAI 일반 그룹 | 0.2x | ≈ 3.0% | 기간 한정 |
+| OpenAI 예비 채널 | 0.25x | ≈ 3.7% | 기간 한정 |
+| OpenAI Pro 라인 | 0.3x | ≈ 4.5% | 기간 한정 |
+| OpenAI Pro 기업 라인 | 0.5x | ≈ 7.5% | 전용 · SLA |
 
 아래는 「OpenAI Pro 라인 0.3x」 기준으로 환산한 가격입니다:
 
@@ -79,68 +79,78 @@ FastAIToken은 국내외 주요 대규모 언어 모델과 동영상 생성 모�
 | `gpt-5.4-mini` | — | $0.225 <sub>($0.75)</sub> | $1.35 <sub>($4.50)</sub> | — | $0.0225 <sub>($0.075)</sub> |
 | `gpt-5.5` | ≤272K | $1.50 <sub>($5.00)</sub> | $9.00 <sub>($30.00)</sub> | — | $0.15 <sub>($0.50)</sub> |
 | `gpt-5.5` | >272K | $3.00 <sub>($10.00)</sub> | $18.00 <sub>($60.00)</sub> | — | $0.30 <sub>($1.00)</sub> |
-| `gpt-5.6-luna / terra` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.60 <sub>($12.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.06 <sub>($0.20)</sub> |
-| `gpt-5.6-luna / terra` | >272K | $1.20 <sub>($4.00)</sub> | $7.20 <sub>($24.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.12 <sub>($0.40)</sub> |
+| `gpt-5.6-luna / gpt-5.6-terra` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.60 <sub>($12.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.06 <sub>($0.20)</sub> |
+| `gpt-5.6-luna / gpt-5.6-terra` | >272K | $1.20 <sub>($4.00)</sub> | $7.20 <sub>($24.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.12 <sub>($0.40)</sub> |
 | `gpt-5.6-sol` | ≤272K | $1.50 <sub>($5.00)</sub> | $9.00 <sub>($30.00)</sub> | $1.875 <sub>($6.25)</sub> | $0.15 <sub>($0.50)</sub> |
 | `gpt-5.6-sol` | >272K | $3.00 <sub>($10.00)</sub> | $13.50 <sub>($45.00)</sub> | $3.75 <sub>($12.50)</sub> | $0.30 <sub>($1.00)</sub> |
 | `gpt-6-astra` | ≤272K | $3.00 <sub>($10.00)</sub> | $15.00 <sub>($50.00)</sub> | $3.75 <sub>($12.50)</sub> | $0.30 <sub>($1.00)</sub> |
 | `gpt-6-astra` | >272K | $6.00 <sub>($20.00)</sub> | $22.50 <sub>($75.00)</sub> | $7.50 <sub>($25.00)</sub> | $0.60 <sub>($2.00)</sub> |
 | `gpt-6-sol` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.06 <sub>($0.20)</sub> |
 | `gpt-6-sol` | >272K | $1.20 <sub>($4.00)</sub> | $6.00 <sub>($20.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.12 <sub>($0.40)</sub> |
-| `gpt-6.1-sol` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.03 <sub>($0.10)</sub> |
-| `gpt-6.1-sol` | >272K | $1.20 <sub>($4.00)</sub> | $6.00 <sub>($20.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.06 <sub>($0.20)</sub> |
+| `gpt-6.1-sol / gpt-6.2-sol` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.03 <sub>($0.10)</sub> |
+| `gpt-6.1-sol / gpt-6.2-sol` | >272K | $1.20 <sub>($4.00)</sub> | $4.50 <sub>($15.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.06 <sub>($0.20)</sub> |
 | `gpt-6.1-terra` | — | $0.30 <sub>($1.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.375 <sub>($1.25)</sub> | $0.015 <sub>($0.05)</sub> |
+| `gpt-6.2-astra` | ≤272K | $2.40 <sub>($8.00)</sub> | $12.00 <sub>($40.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.12 <sub>($0.40)</sub> |
+| `gpt-6.2-astra` | >272K | $4.80 <sub>($16.00)</sub> | $18.00 <sub>($60.00)</sub> | $6.00 <sub>($20.00)</sub> | $0.24 <sub>($0.80)</sub> |
 
-> gpt-5.6-luna는 Terra 모델을 사용하며 terra 요금으로 과금됩니다(gpt-5.6-terra와 동일 가격).
+> 표에서 /로 구분된 모델은 가격이 같습니다. gpt-5.6-luna는 Terra 모델을 사용하며 terra 요금으로 과금됩니다.
 
 ## Claude (Anthropic)
 
-공식 MAX 요금제 풀스펙 채널, 총 14개 모델, 2개 그룹:
+공식 MAX 요금제 풀스펙 채널, 총 15개 모델, 2개 그룹:
 
 | 그룹 | 배율 | 공식가 대비 | 태그 |
 | :--- | ---: | ---: | :--- |
-| Claude Max 그룹 | 1.5x | ≈ 21.1% | 최저가 |
-| Claude Max 기업 라인 | 1.9x | ≈ 26.8% | 전용 · SLA |
+| Claude Max 그룹 | 1.5x | ≈ 22.5% | 최저가 |
+| Claude Max 기업 라인 | 1.9x | ≈ 28.5% | 전용 · SLA |
 
 아래는 「Claude Max 그룹 1.5x」 기준으로 환산한 가격입니다:
 
 | 모델 | 동일 가격 모델 | 입력 | 출력 | 캐시 쓰기 | 캐시 읽기 |
 | :--- | :--- | ---: | ---: | ---: | ---: |
-| `claude-fable-5` | `claude-fable-5-1` | $15.00 <sub>($10.00)</sub> | $75.00 <sub>($50.00)</sub> | $18.75 <sub>($12.50)</sub> | $1.50 <sub>($1.00)</sub> |
+| `claude-fable-5-2` | — | $12.00 <sub>($8.00)</sub> | $60.00 <sub>($40.00)</sub> | $15.00 <sub>($10.00)</sub> | $0.30 <sub>($0.20)</sub> |
+| `claude-fable-5-1` | — | $15.00 <sub>($10.00)</sub> | $75.00 <sub>($50.00)</sub> | $18.75 <sub>($12.50)</sub> | $0.375 <sub>($0.25)</sub> |
+| `claude-fable-5` | — | $15.00 <sub>($10.00)</sub> | $75.00 <sub>($50.00)</sub> | $18.75 <sub>($12.50)</sub> | $1.50 <sub>($1.00)</sub> |
 | `claude-opus-5-5` | — | $6.00 <sub>($4.00)</sub> | $30.00 <sub>($20.00)</sub> | $7.50 <sub>($5.00)</sub> | $0.30 <sub>($0.20)</sub> |
 | `claude-opus-4-6` | `claude-opus-4-7 / 4-8 / 5` | $7.50 <sub>($5.00)</sub> | $37.50 <sub>($25.00)</sub> | $9.375 <sub>($6.25)</sub> | $0.75 <sub>($0.50)</sub> |
-| `claude-sonnet-5` | `claude-sonnet-5-5` | $3.00 <sub>($2.00)</sub> | $15.00 <sub>($10.00)</sub> | $3.75 <sub>($2.50)</sub> | $0.30 <sub>($0.20)</sub> |
+| `claude-sonnet-5-5` | — | $3.00 <sub>($2.00)</sub> | $15.00 <sub>($10.00)</sub> | $3.75 <sub>($2.50)</sub> | $0.15 <sub>($0.10)</sub> |
+| `claude-sonnet-5` | — | $3.00 <sub>($2.00)</sub> | $15.00 <sub>($10.00)</sub> | $3.75 <sub>($2.50)</sub> | $0.30 <sub>($0.20)</sub> |
 | `claude-sonnet-4-5` | `claude-sonnet-4-6` | $4.50 <sub>($3.00)</sub> | $22.50 <sub>($15.00)</sub> | $5.625 <sub>($3.75)</sub> | $0.45 <sub>($0.30)</sub> |
 | `claude-haiku-5-5` | — | $0.15 <sub>($0.10)</sub> | $0.75 <sub>($0.50)</sub> | $0.1875 <sub>($0.125)</sub> | $0.015 <sub>($0.01)</sub> |
 | `claude-haiku-4-5` | `claude-haiku-4-6` | $0.375 <sub>($0.25)</sub> | $1.875 <sub>($1.25)</sub> | $0.45 <sub>($0.30)</sub> | $0.045 <sub>($0.03)</sub> |
 
-> 1시간 캐시 쓰기: claude-opus-5-5 $12.00, claude-haiku-5-5 $0.30.
+> 캐시 쓰기는 5분 캐시이며, 1시간 캐시 쓰기는 입력 가격 × 2로 모든 모델에 적용됩니다.
 
 ## Gemini (Google)
 
-Gemini 3.8 Flash / Gemini 4 Argon 지원. 그룹 「Gemini Chat / Coding [argon4 신규]」, 배율 **0.3x**:
+Gemini 3.8 Flash / Gemini 4 Argon / Carbon / Hydrogen / Neon 지원. 그룹 「Gemini Chat / Coding [argon4 신규]」, 배율 **0.8x**:
 
 | 모델 | 입력 | 출력 | 캐시 읽기 |
 | :--- | ---: | ---: | ---: |
-| `gemini-3.8-flash` | $0.225 <sub>($0.75)</sub> | $1.125 <sub>($3.75)</sub> | $0.0225 <sub>($0.075)</sub> |
-| `gemini-4-argon` | $0.60 <sub>($2.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.03 <sub>($0.10)</sub> |
+| `gemini-3.8-flash` | $0.60 <sub>($0.75)</sub> | $3.00 <sub>($3.75)</sub> | $0.06 <sub>($0.075)</sub> |
+| `gemini-4-argon` | $3.20 <sub>($4.00)</sub> | $16.00 <sub>($20.00)</sub> | $0.16 <sub>($0.20)</sub> |
+| `gemini-4-carbon` | $3.20 <sub>($4.00)</sub> | $16.00 <sub>($20.00)</sub> | $0.16 <sub>($0.20)</sub> |
+| `gemini-4-hydrogen` | $1.20 <sub>($1.50)</sub> | $6.00 <sub>($7.50)</sub> | $0.06 <sub>($0.075)</sub> |
+| `gemini-4-neon` | $2.40 <sub>($3.00)</sub> | $12.00 <sub>($15.00)</sub> | $0.12 <sub>($0.15)</sub> |
 
-## 중국 모델 (DeepSeek / GLM / Kimi / Doubao)
+## 중국 모델 (DeepSeek / GLM / Kimi / Qwen / Doubao)
 
-총 28개 모델, DeepSeek V4 Pro / GLM 5.2 등 지원. 그룹 「중국 모델 - DeepSeek / GLM」 및 「CN 접속점」, 배율 **1x**(동적 할인), 실제 결제가 = 정가.
+총 23개 모델, DeepSeek V4 Pro / GLM 5.4 / Qwen4 Max 등 지원. 그룹 「중국 모델」 및 「CN 접속점」, 배율 **1x**(동적 할인), 실제 결제가 = 정가.
 
 중국 모델은 원래 위안화 기준이라 환율 차이가 없습니다. 정가를 **1위안 = 1달러**로 제조사 공식 위안화 가격과 직접 비교하며, 공식가 대비 = 정가 ÷ 공식가입니다. 대부분 모델이 공식가보다 저렴하며 각 표의 마지막 열을 참고하세요(공식가는 제조사 요금 페이지 기준, 2026-11).
 
-### DeepSeek
+### DeepSeek / Hunyuan / MiniMax / StepFun
 
-> 평일 피크 시간 09:00–12:00, 14:00–18:00 (GMT+8) 가격 ×2: `deepseek-v4-flash`, `deepseek-v4-pro`, `deepseek-v4.1-flash`
+> 평일 피크 시간 09:00–12:00, 14:00–18:00 (GMT+8) 가격 ×2: `deepseek-v4-flash`, `deepseek-v4-1-flash-261017`
 
 | 모델 | 입력 | 출력 | 캐시 쓰기 | 캐시 읽기 | 공식가 대비 |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | `deepseek-v4-flash` | $1.05 | $3.15 | $1.05 | $0.035 | 입력 105%<br>출력 78.75%<br>캐시 읽기 175% |
-| `deepseek-v4-pro` | $3.15 | $9.45 | $3.15 | $0.105 | 70% |
-| `deepseek-v4.1-flash`<br><sub>동일 가격: deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 70% |
+| `deepseek-v4-pro`<br><sub>동일 가격: deepseek-v4-pro-ga-260813</sub> | $6.30 | $18.90 | $6.30 | $0.21 | 140% |
+| `deepseek-v4-1-flash-261017`<br><sub>동일 가격: deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 70% |
 | `hy4` | $3.00 | $9.00 | $3.00 | $0.15 | 50% |
+| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 105% |
+| `step-5` | $5.60 | $16.00 | $5.60 | $0.56 | 80% |
 
 ### Zhipu GLM
 
@@ -150,11 +160,9 @@ Gemini 3.8 Flash / Gemini 4 Argon 지원. 그룹 「Gemini Chat / Coding [argon4
 | `glm-5` | 입력 ≥32K | $6.00 | $22.00 | — | $1.50 | 공식가와 동일 |
 | `glm-5-turbo` | 입력 <32K | $5.00 | $22.00 | — | $1.20 | 공식가와 동일 |
 | `glm-5-turbo` | 입력 ≥32K | $7.00 | $26.00 | — | $1.80 | 공식가와 동일 |
-| `glm-5.1` | 입력 <32K | $3.60 | $14.40 | — | $0.78 | 60% |
-| `glm-5.1` | 입력 ≥32K | $4.80 | $16.80 | — | $1.20 | 60% |
-| `glm-5.2` | — | $5.60 | $19.60 | — | $1.40 | 70% |
 | `glm-5.3` | — | $6.40 | $22.40 | $6.40 | $1.60 | 80% |
 | `glm-5.3-flash` | — | $0.64 | $2.24 | $0.64 | $0.184 | 80% |
+| `glm-5.4` | — | $7.20 | $25.20 | $7.20 | $1.80 | 90% |
 
 ### Kimi (Moonshot AI)
 
@@ -162,6 +170,14 @@ Gemini 3.8 Flash / Gemini 4 Argon 지원. 그룹 「Gemini Chat / Coding [argon4
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | `kimi-k3` | $19.00 | $95.00 | $19.00<br><sub>1시간: $38.00</sub> | $1.90 | 95% |
 | `kimi-k3.1-pro` | $13.00 | $68.00 | $13.00<br><sub>1시간: $26.00</sub> | $1.30 | 공식가와 동일 |
+
+### Qwen (Alibaba Cloud)
+
+| 모델 | 입력 | 출력 | 캐시 쓰기 | 캐시 읽기 | 공식가 대비 |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| `qwen3.8-flash` | $0.72 | $2.43 | $1.125 | $0.09 | 90% |
+| `qwen3.8-max`<br><sub>동일 가격: qwen3.8-max-0902</sub> | $10.80 | $32.40 | $13.50 | $1.35 | 90% |
+| `qwen4-max` | $9.00 | $27.00 | $11.25<br><sub>1시간: $18.00</sub> | $0.45 | 90% |
 
 ### Doubao Seed (ByteDance)
 
@@ -171,22 +187,37 @@ Gemini 3.8 Flash / Gemini 4 Argon 지원. 그룹 「Gemini Chat / Coding [argon4
 
 ## 동영상 모델
 
-총 18개 모델, Seedance 2.5 / MiniMax H3 / Veo 3.1 / Wan 3.0 지원. 그룹 「동영상 생성 - seedance/h3」, 배율 **1x**.
+총 33개 모델, Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0 지원. 그룹 「동영상 생성 - seedance/h3」, 배율 **1x**.
 
 ### 초 단위 과금 (달러 / 초)
 
 | 모델 | 기본 | 480p | 720p | 768p | 1080p | 2K | 4K |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| auto-video-hd<br><sub>auto-video-hd, ll2-auto-hd</sub> | — | — | $0.0001 | — | $0.0001 | $0.0001 | — |
+| HappyWan Prime<br><sub>happywan-prime-time</sub> | — | $0.45 | $0.90 | — | $1.80 | — | — |
+| HappyWan<br><sub>happywan-time</sub> | — | $0.30 | $0.60 | — | $1.20 | — | — |
 | H-Seedance 2.0 Lite<br><sub>hseedance-2.0-lite-time</sub> | — | $0.297 | — | $0.375 | $0.50 | $0.625 | $0.75 |
-| H-Seedance 2.0 Pro Mini<br><sub>hseedance-2.0-pro-mini-time</sub> | — | $0.209 | $0.412 | $0.412 | $0.90 | $0.99 | $1.089 |
 | H-Seedance 2.0 Pro Fast<br><sub>hseedance-2.0-pro-fast-time</sub> | — | $0.335 | $0.645 | $0.645 | $1.40 | $1.54 | $1.694 |
+| H-Seedance 2.0 Pro Mini<br><sub>hseedance-2.0-pro-mini-time</sub> | — | $0.209 | $0.412 | $0.412 | $0.90 | $0.99 | $1.089 |
 | H-Seedance 2.0 Pro<br><sub>hseedance-2.0-pro-time</sub> | — | $0.416 | $0.795 | $0.795 | $1.73 | $4.30 | $4.90 |
 | H-Seedance 2.5 Pro<br><sub>hseedance-2.5-pro-time</sub> | — | $0.606 | $1.188 | $1.188 | $2.587 | $6.37 | $7.007 |
-| Seedance 2.0 Fast / Seedance 2.0<br><sub>seedance-2.0-fast-time</sub> | — | $0.45 | $0.59 | — | $0.70 | — | — |
+| Kling 2.5<br><sub>kling-2.5-time</sub> | — | — | $0.30 | — | $0.50 | — | — |
+| Kling 3.0 有声<br><sub>kling-3.0-audio-time</sub> | — | — | $0.90 | — | $1.20 | — | — |
+| Kling 3.0<br><sub>kling-3.0-time</sub> | — | — | $0.60 | — | $0.80 | — | — |
+| Kling 4.0<br><sub>kling-4.0-time</sub> | — | — | $1.00 | — | $1.50 | — | — |
+| MAGI-2<br><sub>magi-2-time</sub> | — | — | — | — | $0.50 | — | — |
+| MH-Seedance 2.0 Fast<br><sub>mhseedance-2.0-fast-time</sub> | — | $0.273 | $0.325 | — | — | — | — |
+| MH-Seedance 2.0 Mini<br><sub>mhseedance-2.0-mini-time</sub> | — | $0.195 | $0.195 | — | — | — | — |
+| MH-Seedance 2.0<br><sub>mhseedance-2.0-time</sub> | — | $0.455 | $0.455 | — | $1.56 | — | $3.25 |
+| MH-Seedance 2.5 Flash<br><sub>mhseedance-2.5-flash-time</sub> | — | $0.286 | $0.481 | — | — | — | — |
+| MH-Seedance 2.5<br><sub>mhseedance-2.5-time</sub> | — | $0.468 | $0.507 | — | $1.625 | — | — |
 | MiniMax H3<br><sub>minimax-h3-time</sub> | — | — | — | $0.07 | $0.08 | — | — |
-| Wan 3.0 Video<br><sub>wan-3.0-time</sub> | — | $0.30 | $0.60 | — | $1.30 | — | — |
+| MZ-Seedance 2.0 Fast<br><sub>mzseedance-2.0-fast-time</sub> | — | $0.40 | $0.80 | — | — | — | — |
+| MZ-Seedance 2.0 Mini<br><sub>mzseedance-2.0-mini-time</sub> | — | $0.30 | $0.50 | — | — | — | — |
+| Seedance 2.0 Fast / Seedance 2.0<br><sub>seedance-2.0-fast-time</sub> | — | $0.45 | $0.59 | — | $0.70 | — | — |
 | Veo 3.1<br><sub>veo3.1-time</sub> | $0.14 | — | — | — | — | — | — |
-| auto-video-hd<br><sub>auto-video-hd, ll2-auto-hd</sub> | — | — | $0.0001 | — | $0.0001 | $0.0001 | — |
+| Wan 3.0 Video Prime<br><sub>wan-3.0-prime-time</sub> | — | $0.2925 | $0.585 | — | $1.17 | — | — |
+| Wan 3.0 Video<br><sub>wan-3.0-time</sub> | — | $0.165 | $0.33 | — | $0.66 | — | — |
 
 ### token 단위 과금 (달러 / 100만 tokens)
 
@@ -217,7 +248,7 @@ client = OpenAI(
 )
 
 resp = client.chat.completions.create(
-    model="gpt-5.5",
+    model="gpt-6-astra",
     messages=[{"role": "user", "content": "안녕하세요!"}],
 )
 print(resp.choices[0].message.content)

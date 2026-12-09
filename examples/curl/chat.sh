@@ -8,7 +8,7 @@ set -euo pipefail
 
 : "${FASTAITOKEN_API_KEY:?Set FASTAITOKEN_API_KEY}"
 : "${FASTAITOKEN_BASE_URL:?Set FASTAITOKEN_BASE_URL}"
-MODEL="${FASTAITOKEN_MODEL:-gpt-5.5}"
+MODEL="${FASTAITOKEN_MODEL:-gpt-6-astra}"
 
 curl -sS "${FASTAITOKEN_BASE_URL%/}/chat/completions" \
   -H "Authorization: Bearer ${FASTAITOKEN_API_KEY}" \

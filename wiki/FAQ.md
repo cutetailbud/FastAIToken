@@ -7,8 +7,8 @@ Yes. Top-ups convert CNY to USD credit at 1:1; usage is then charged at `list pr
 
 ### Claude 倍率大于 1，还便宜吗？ / Claude multipliers are above 1. Is it still cheaper?
 
-是的。由于 1 元 = 1 美元额度，1.5x 分组的人民币成本约为官方价的 21.1%（按 1 美元 ≈ 7.1 元估算）。
-Yes. Because 1 CNY buys 1 USD of credit, a 1.5x group costs about 21.1% of the official price (at 1 USD ≈ 7.1 CNY).
+是的。由于 1 元 = 1 美元额度，1.5x 分组的人民币成本约为官方价的 22.5%（按 1 美元 ≈ 6.67 元估算）。
+Yes. Because 1 CNY buys 1 USD of credit, a 1.5x group costs about 22.5% of the official price (at 1 USD ≈ 6.67 CNY).
 
 ### Base URL 在哪里？ / Where do I find the base URL?
 

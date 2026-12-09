@@ -12,7 +12,7 @@ All prices are **list prices in USD**; multiply by the group multiplier to get t
 | :--- | :--- | :--- |
 | `website` | string | 官网地址 / Website URL |
 | `note` | string | 说明文字 / Human-readable note |
-| `assumed_usd_cny` | number | 估算折扣所用汇率（当前 7.1）/ Exchange rate used for discount estimates (now 7.1) |
+| `assumed_usd_cny` | number | 估算折扣所用汇率（当前 6.67）/ Exchange rate used for discount estimates (now 6.67) |
 | `groups` | array | 分组列表 / Groups |
 | `models` | array | 模型列表 / Models |
 
@@ -53,13 +53,13 @@ A model may appear more than once (e.g. one entry per context tier).
 
 ```json
 {
-  "model": "gpt-5.5",
+  "model": "gpt-6-astra",
   "provider": "openai",
   "unit": "USD/1M tokens",
-  "input": 5.0,
-  "output": 30.0,
-  "cache_write": null,
-  "cache_read": 0.5,
+  "input": 10.0,
+  "output": 50.0,
+  "cache_write": 12.5,
+  "cache_read": 1.0,
   "context": "≤272K"
 }
 ```

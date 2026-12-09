@@ -38,38 +38,38 @@ Harga dibayar = Harga senarai × Pengganda kumpulan
 
 Semua harga di bawah dalam **USD bagi setiap 1M token** (kecuali video per saat), dipaparkan sebagai `harga dibayar (harga senarai)`. Harga boleh berubah pada bila-bila masa — **harga di laman web adalah muktamad**.
 
-**Berapa murah berbanding harga rasmi?** Harga rasmi dalam USD, tetapi di sini **1 CNY = kredit 1 USD**, kemudian penggunaan didarab dengan pengganda kumpulan. Pada kadar 1 USD ≈ 7.1 CNY:
+**Berapa murah berbanding harga rasmi?** Harga rasmi dalam USD, tetapi di sini **1 CNY = kredit 1 USD**, kemudian penggunaan didarab dengan pengganda kumpulan. Pada kadar 1 USD ≈ 6.67 CNY:
 
-**Kos sebenar ≈ harga rasmi × pengganda ÷ 7.1**
+**Kos sebenar ≈ harga rasmi × pengganda ÷ 6.67**
 
-Contoh kumpulan 0.3x: 0.3 ÷ 7.1 ≈ **4.2%** daripada harga rasmi.
+Contoh kumpulan 0.3x: 0.3 ÷ 6.67 ≈ **4.5%** daripada harga rasmi.
 
 ### Diskaun efektif mengikut kumpulan
 
 | Kumpulan | Pengganda | Berbanding harga rasmi |
 | :--- | ---: | ---: |
-| Kumpulan Promosi OpenAI | 0.06x | ≈ 0.85% |
-| Kumpulan Standard OpenAI | 0.2x | ≈ 2.8% |
-| Saluran Sandaran OpenAI | 0.25x | ≈ 3.5% |
-| Laluan OpenAI Pro | 0.3x | ≈ 4.2% |
-| Laluan Korporat OpenAI Pro | 0.5x | ≈ 7.0% |
-| Kumpulan Claude Max | 1.5x | ≈ 21.1% |
-| Laluan Korporat Claude Max | 1.9x | ≈ 26.8% |
-| Gemini Chat / Coding | 0.3x | ≈ 4.2% |
-| Model CN – DeepSeek / GLM (termasuk Kimi / Doubao) | 1x | ≈ 50–100% (berbeza mengikut model) |
-| Penjanaan Video – seedance/h3 | 1x | ≈ 14.1% |
+| Kumpulan Promosi OpenAI | 0.06x | ≈ 0.90% |
+| Kumpulan Standard OpenAI | 0.2x | ≈ 3.0% |
+| Saluran Sandaran OpenAI | 0.25x | ≈ 3.7% |
+| Laluan OpenAI Pro | 0.3x | ≈ 4.5% |
+| Laluan Korporat OpenAI Pro | 0.5x | ≈ 7.5% |
+| Kumpulan Claude Max | 1.5x | ≈ 22.5% |
+| Laluan Korporat Claude Max | 1.9x | ≈ 28.5% |
+| Gemini Chat / Coding | 0.8x | ≈ 12.0% |
+| Model CN – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | ≈ 50% – 140% (berbeza mengikut model) |
+| Penjanaan Video – seedance/h3 | 1x | ≈ 15.0% |
 
 ## OpenAI
 
-10 model dalam 5 kumpulan:
+12 model dalam 5 kumpulan:
 
 | Kumpulan | Pengganda | Berbanding harga rasmi | Label |
 | :--- | ---: | ---: | :--- |
-| Kumpulan Promosi OpenAI | 0.06x | ≈ 0.85% | Terendah · Masa terhad |
-| Kumpulan Standard OpenAI | 0.2x | ≈ 2.8% | Masa terhad |
-| Saluran Sandaran OpenAI | 0.25x | ≈ 3.5% | Masa terhad |
-| Laluan OpenAI Pro | 0.3x | ≈ 4.2% | Masa terhad |
-| Laluan Korporat OpenAI Pro | 0.5x | ≈ 7.0% | Eksklusif · SLA |
+| Kumpulan Promosi OpenAI | 0.06x | ≈ 0.90% | Terendah · Masa terhad |
+| Kumpulan Standard OpenAI | 0.2x | ≈ 3.0% | Masa terhad |
+| Saluran Sandaran OpenAI | 0.25x | ≈ 3.7% | Masa terhad |
+| Laluan OpenAI Pro | 0.3x | ≈ 4.5% | Masa terhad |
+| Laluan Korporat OpenAI Pro | 0.5x | ≈ 7.5% | Eksklusif · SLA |
 
 Harga di bawah dikira mengikut “Laluan OpenAI Pro” 0.3x:
 
@@ -79,68 +79,78 @@ Harga di bawah dikira mengikut “Laluan OpenAI Pro” 0.3x:
 | `gpt-5.4-mini` | — | $0.225 <sub>($0.75)</sub> | $1.35 <sub>($4.50)</sub> | — | $0.0225 <sub>($0.075)</sub> |
 | `gpt-5.5` | ≤272K | $1.50 <sub>($5.00)</sub> | $9.00 <sub>($30.00)</sub> | — | $0.15 <sub>($0.50)</sub> |
 | `gpt-5.5` | >272K | $3.00 <sub>($10.00)</sub> | $18.00 <sub>($60.00)</sub> | — | $0.30 <sub>($1.00)</sub> |
-| `gpt-5.6-luna / terra` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.60 <sub>($12.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.06 <sub>($0.20)</sub> |
-| `gpt-5.6-luna / terra` | >272K | $1.20 <sub>($4.00)</sub> | $7.20 <sub>($24.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.12 <sub>($0.40)</sub> |
+| `gpt-5.6-luna / gpt-5.6-terra` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.60 <sub>($12.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.06 <sub>($0.20)</sub> |
+| `gpt-5.6-luna / gpt-5.6-terra` | >272K | $1.20 <sub>($4.00)</sub> | $7.20 <sub>($24.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.12 <sub>($0.40)</sub> |
 | `gpt-5.6-sol` | ≤272K | $1.50 <sub>($5.00)</sub> | $9.00 <sub>($30.00)</sub> | $1.875 <sub>($6.25)</sub> | $0.15 <sub>($0.50)</sub> |
 | `gpt-5.6-sol` | >272K | $3.00 <sub>($10.00)</sub> | $13.50 <sub>($45.00)</sub> | $3.75 <sub>($12.50)</sub> | $0.30 <sub>($1.00)</sub> |
 | `gpt-6-astra` | ≤272K | $3.00 <sub>($10.00)</sub> | $15.00 <sub>($50.00)</sub> | $3.75 <sub>($12.50)</sub> | $0.30 <sub>($1.00)</sub> |
 | `gpt-6-astra` | >272K | $6.00 <sub>($20.00)</sub> | $22.50 <sub>($75.00)</sub> | $7.50 <sub>($25.00)</sub> | $0.60 <sub>($2.00)</sub> |
 | `gpt-6-sol` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.06 <sub>($0.20)</sub> |
 | `gpt-6-sol` | >272K | $1.20 <sub>($4.00)</sub> | $6.00 <sub>($20.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.12 <sub>($0.40)</sub> |
-| `gpt-6.1-sol` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.03 <sub>($0.10)</sub> |
-| `gpt-6.1-sol` | >272K | $1.20 <sub>($4.00)</sub> | $6.00 <sub>($20.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.06 <sub>($0.20)</sub> |
+| `gpt-6.1-sol / gpt-6.2-sol` | ≤272K | $0.60 <sub>($2.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.75 <sub>($2.50)</sub> | $0.03 <sub>($0.10)</sub> |
+| `gpt-6.1-sol / gpt-6.2-sol` | >272K | $1.20 <sub>($4.00)</sub> | $4.50 <sub>($15.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.06 <sub>($0.20)</sub> |
 | `gpt-6.1-terra` | — | $0.30 <sub>($1.00)</sub> | $1.50 <sub>($5.00)</sub> | $0.375 <sub>($1.25)</sub> | $0.015 <sub>($0.05)</sub> |
+| `gpt-6.2-astra` | ≤272K | $2.40 <sub>($8.00)</sub> | $12.00 <sub>($40.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.12 <sub>($0.40)</sub> |
+| `gpt-6.2-astra` | >272K | $4.80 <sub>($16.00)</sub> | $18.00 <sub>($60.00)</sub> | $6.00 <sub>($20.00)</sub> | $0.24 <sub>($0.80)</sub> |
 
-> gpt-5.6-luna menggunakan model Terra dan dicaj sebagai terra (harga sama dengan gpt-5.6-terra).
+> Model yang dipisahkan dengan / dalam jadual mempunyai harga sama. gpt-5.6-luna menggunakan model Terra dan dicaj sebagai terra.
 
 ## Claude (Anthropic)
 
-Saluran berkuasa penuh berasaskan pelan MAX rasmi. 14 model dalam 2 kumpulan:
+Saluran berkuasa penuh berasaskan pelan MAX rasmi. 15 model dalam 2 kumpulan:
 
 | Kumpulan | Pengganda | Berbanding harga rasmi | Label |
 | :--- | ---: | ---: | :--- |
-| Kumpulan Claude Max | 1.5x | ≈ 21.1% | Terendah |
-| Laluan Korporat Claude Max | 1.9x | ≈ 26.8% | Eksklusif · SLA |
+| Kumpulan Claude Max | 1.5x | ≈ 22.5% | Terendah |
+| Laluan Korporat Claude Max | 1.9x | ≈ 28.5% | Eksklusif · SLA |
 
 Harga di bawah dikira mengikut “Kumpulan Claude Max” 1.5x:
 
 | Model | Harga sama | Input | Output | Tulis cache | Baca cache |
 | :--- | :--- | ---: | ---: | ---: | ---: |
-| `claude-fable-5` | `claude-fable-5-1` | $15.00 <sub>($10.00)</sub> | $75.00 <sub>($50.00)</sub> | $18.75 <sub>($12.50)</sub> | $1.50 <sub>($1.00)</sub> |
+| `claude-fable-5-2` | — | $12.00 <sub>($8.00)</sub> | $60.00 <sub>($40.00)</sub> | $15.00 <sub>($10.00)</sub> | $0.30 <sub>($0.20)</sub> |
+| `claude-fable-5-1` | — | $15.00 <sub>($10.00)</sub> | $75.00 <sub>($50.00)</sub> | $18.75 <sub>($12.50)</sub> | $0.375 <sub>($0.25)</sub> |
+| `claude-fable-5` | — | $15.00 <sub>($10.00)</sub> | $75.00 <sub>($50.00)</sub> | $18.75 <sub>($12.50)</sub> | $1.50 <sub>($1.00)</sub> |
 | `claude-opus-5-5` | — | $6.00 <sub>($4.00)</sub> | $30.00 <sub>($20.00)</sub> | $7.50 <sub>($5.00)</sub> | $0.30 <sub>($0.20)</sub> |
 | `claude-opus-4-6` | `claude-opus-4-7 / 4-8 / 5` | $7.50 <sub>($5.00)</sub> | $37.50 <sub>($25.00)</sub> | $9.375 <sub>($6.25)</sub> | $0.75 <sub>($0.50)</sub> |
-| `claude-sonnet-5` | `claude-sonnet-5-5` | $3.00 <sub>($2.00)</sub> | $15.00 <sub>($10.00)</sub> | $3.75 <sub>($2.50)</sub> | $0.30 <sub>($0.20)</sub> |
+| `claude-sonnet-5-5` | — | $3.00 <sub>($2.00)</sub> | $15.00 <sub>($10.00)</sub> | $3.75 <sub>($2.50)</sub> | $0.15 <sub>($0.10)</sub> |
+| `claude-sonnet-5` | — | $3.00 <sub>($2.00)</sub> | $15.00 <sub>($10.00)</sub> | $3.75 <sub>($2.50)</sub> | $0.30 <sub>($0.20)</sub> |
 | `claude-sonnet-4-5` | `claude-sonnet-4-6` | $4.50 <sub>($3.00)</sub> | $22.50 <sub>($15.00)</sub> | $5.625 <sub>($3.75)</sub> | $0.45 <sub>($0.30)</sub> |
 | `claude-haiku-5-5` | — | $0.15 <sub>($0.10)</sub> | $0.75 <sub>($0.50)</sub> | $0.1875 <sub>($0.125)</sub> | $0.015 <sub>($0.01)</sub> |
 | `claude-haiku-4-5` | `claude-haiku-4-6` | $0.375 <sub>($0.25)</sub> | $1.875 <sub>($1.25)</sub> | $0.45 <sub>($0.30)</sub> | $0.045 <sub>($0.03)</sub> |
 
-> Tulis cache 1 jam: claude-opus-5-5 $12.00, claude-haiku-5-5 $0.30.
+> Tulis cache ialah cache 5 minit; tulis cache 1 jam ialah harga input × 2, untuk semua model.
 
 ## Gemini (Google)
 
-Menyokong Gemini 3.8 Flash / Gemini 4 Argon. Kumpulan “Gemini Chat / Coding [argon4 baharu]”, pengganda **0.3x**:
+Menyokong Gemini 3.8 Flash / Gemini 4 Argon / Carbon / Hydrogen / Neon. Kumpulan “Gemini Chat / Coding [argon4 baharu]”, pengganda **0.8x**:
 
 | Model | Input | Output | Baca cache |
 | :--- | ---: | ---: | ---: |
-| `gemini-3.8-flash` | $0.225 <sub>($0.75)</sub> | $1.125 <sub>($3.75)</sub> | $0.0225 <sub>($0.075)</sub> |
-| `gemini-4-argon` | $0.60 <sub>($2.00)</sub> | $3.00 <sub>($10.00)</sub> | $0.03 <sub>($0.10)</sub> |
+| `gemini-3.8-flash` | $0.60 <sub>($0.75)</sub> | $3.00 <sub>($3.75)</sub> | $0.06 <sub>($0.075)</sub> |
+| `gemini-4-argon` | $3.20 <sub>($4.00)</sub> | $16.00 <sub>($20.00)</sub> | $0.16 <sub>($0.20)</sub> |
+| `gemini-4-carbon` | $3.20 <sub>($4.00)</sub> | $16.00 <sub>($20.00)</sub> | $0.16 <sub>($0.20)</sub> |
+| `gemini-4-hydrogen` | $1.20 <sub>($1.50)</sub> | $6.00 <sub>($7.50)</sub> | $0.06 <sub>($0.075)</sub> |
+| `gemini-4-neon` | $2.40 <sub>($3.00)</sub> | $12.00 <sub>($15.00)</sub> | $0.12 <sub>($0.15)</sub> |
 
-## Model China (DeepSeek / GLM / Kimi / Doubao)
+## Model China (DeepSeek / GLM / Kimi / Qwen / Doubao)
 
-28 model, termasuk DeepSeek V4 Pro dan GLM 5.2. Kumpulan “Model CN – DeepSeek / GLM” dan “Titik akses CN”, pengganda **1x** (diskaun dinamik) — harga dibayar sama dengan harga senarai.
+23 model, termasuk DeepSeek V4 Pro dan GLM 5.4 / Qwen4 Max. Kumpulan “Model CN” dan “Titik akses CN”, pengganda **1x** (diskaun dinamik) — harga dibayar sama dengan harga senarai.
 
 Model China memang dihargakan dalam CNY, jadi tiada perbezaan kadar tukaran: harga senarai dibandingkan terus dengan harga rasmi CNY vendor pada **1 CNY = 1 USD**, iaitu berbanding harga rasmi = harga senarai ÷ harga rasmi. Kebanyakan model lebih murah daripada harga rasmi; lihat lajur terakhir setiap jadual (harga rasmi daripada halaman harga vendor, 2026-11).
 
-### DeepSeek
+### DeepSeek / Hunyuan / MiniMax / StepFun
 
-> Waktu puncak hari bekerja 09:00–12:00 dan 14:00–18:00 (GMT+8): harga ×2: `deepseek-v4-flash`, `deepseek-v4-pro`, `deepseek-v4.1-flash`
+> Waktu puncak hari bekerja 09:00–12:00 dan 14:00–18:00 (GMT+8): harga ×2: `deepseek-v4-flash`, `deepseek-v4-1-flash-261017`
 
 | Model | Input | Output | Tulis cache | Baca cache | Berbanding harga rasmi |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | `deepseek-v4-flash` | $1.05 | $3.15 | $1.05 | $0.035 | Input 105%<br>Output 78.75%<br>Baca cache 175% |
-| `deepseek-v4-pro` | $3.15 | $9.45 | $3.15 | $0.105 | 70% |
-| `deepseek-v4.1-flash`<br><sub>harga sama: deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 70% |
+| `deepseek-v4-pro`<br><sub>harga sama: deepseek-v4-pro-ga-260813</sub> | $6.30 | $18.90 | $6.30 | $0.21 | 140% |
+| `deepseek-v4-1-flash-261017`<br><sub>harga sama: deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 70% |
 | `hy4` | $3.00 | $9.00 | $3.00 | $0.15 | 50% |
+| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 105% |
+| `step-5` | $5.60 | $16.00 | $5.60 | $0.56 | 80% |
 
 ### Zhipu GLM
 
@@ -150,11 +160,9 @@ Model China memang dihargakan dalam CNY, jadi tiada perbezaan kadar tukaran: har
 | `glm-5` | Input ≥32K | $6.00 | $22.00 | — | $1.50 | Sama dengan rasmi |
 | `glm-5-turbo` | Input <32K | $5.00 | $22.00 | — | $1.20 | Sama dengan rasmi |
 | `glm-5-turbo` | Input ≥32K | $7.00 | $26.00 | — | $1.80 | Sama dengan rasmi |
-| `glm-5.1` | Input <32K | $3.60 | $14.40 | — | $0.78 | 60% |
-| `glm-5.1` | Input ≥32K | $4.80 | $16.80 | — | $1.20 | 60% |
-| `glm-5.2` | — | $5.60 | $19.60 | — | $1.40 | 70% |
 | `glm-5.3` | — | $6.40 | $22.40 | $6.40 | $1.60 | 80% |
 | `glm-5.3-flash` | — | $0.64 | $2.24 | $0.64 | $0.184 | 80% |
+| `glm-5.4` | — | $7.20 | $25.20 | $7.20 | $1.80 | 90% |
 
 ### Kimi (Moonshot AI)
 
@@ -162,6 +170,14 @@ Model China memang dihargakan dalam CNY, jadi tiada perbezaan kadar tukaran: har
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | `kimi-k3` | $19.00 | $95.00 | $19.00<br><sub>1 jam: $38.00</sub> | $1.90 | 95% |
 | `kimi-k3.1-pro` | $13.00 | $68.00 | $13.00<br><sub>1 jam: $26.00</sub> | $1.30 | Sama dengan rasmi |
+
+### Qwen (Alibaba Cloud)
+
+| Model | Input | Output | Tulis cache | Baca cache | Berbanding harga rasmi |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| `qwen3.8-flash` | $0.72 | $2.43 | $1.125 | $0.09 | 90% |
+| `qwen3.8-max`<br><sub>harga sama: qwen3.8-max-0902</sub> | $10.80 | $32.40 | $13.50 | $1.35 | 90% |
+| `qwen4-max` | $9.00 | $27.00 | $11.25<br><sub>1 jam: $18.00</sub> | $0.45 | 90% |
 
 ### Doubao Seed (ByteDance)
 
@@ -171,22 +187,37 @@ Model China memang dihargakan dalam CNY, jadi tiada perbezaan kadar tukaran: har
 
 ## Model Video
 
-18 model, termasuk Seedance 2.5 / MiniMax H3 / Veo 3.1 / Wan 3.0. Kumpulan “Penjanaan Video – seedance/h3”, pengganda **1x**.
+33 model, termasuk Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0. Kumpulan “Penjanaan Video – seedance/h3”, pengganda **1x**.
 
 ### Caj per saat (USD / saat)
 
 | Model | Lalai | 480p | 720p | 768p | 1080p | 2K | 4K |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| auto-video-hd<br><sub>auto-video-hd, ll2-auto-hd</sub> | — | — | $0.0001 | — | $0.0001 | $0.0001 | — |
+| HappyWan Prime<br><sub>happywan-prime-time</sub> | — | $0.45 | $0.90 | — | $1.80 | — | — |
+| HappyWan<br><sub>happywan-time</sub> | — | $0.30 | $0.60 | — | $1.20 | — | — |
 | H-Seedance 2.0 Lite<br><sub>hseedance-2.0-lite-time</sub> | — | $0.297 | — | $0.375 | $0.50 | $0.625 | $0.75 |
-| H-Seedance 2.0 Pro Mini<br><sub>hseedance-2.0-pro-mini-time</sub> | — | $0.209 | $0.412 | $0.412 | $0.90 | $0.99 | $1.089 |
 | H-Seedance 2.0 Pro Fast<br><sub>hseedance-2.0-pro-fast-time</sub> | — | $0.335 | $0.645 | $0.645 | $1.40 | $1.54 | $1.694 |
+| H-Seedance 2.0 Pro Mini<br><sub>hseedance-2.0-pro-mini-time</sub> | — | $0.209 | $0.412 | $0.412 | $0.90 | $0.99 | $1.089 |
 | H-Seedance 2.0 Pro<br><sub>hseedance-2.0-pro-time</sub> | — | $0.416 | $0.795 | $0.795 | $1.73 | $4.30 | $4.90 |
 | H-Seedance 2.5 Pro<br><sub>hseedance-2.5-pro-time</sub> | — | $0.606 | $1.188 | $1.188 | $2.587 | $6.37 | $7.007 |
-| Seedance 2.0 Fast / Seedance 2.0<br><sub>seedance-2.0-fast-time</sub> | — | $0.45 | $0.59 | — | $0.70 | — | — |
+| Kling 2.5<br><sub>kling-2.5-time</sub> | — | — | $0.30 | — | $0.50 | — | — |
+| Kling 3.0 有声<br><sub>kling-3.0-audio-time</sub> | — | — | $0.90 | — | $1.20 | — | — |
+| Kling 3.0<br><sub>kling-3.0-time</sub> | — | — | $0.60 | — | $0.80 | — | — |
+| Kling 4.0<br><sub>kling-4.0-time</sub> | — | — | $1.00 | — | $1.50 | — | — |
+| MAGI-2<br><sub>magi-2-time</sub> | — | — | — | — | $0.50 | — | — |
+| MH-Seedance 2.0 Fast<br><sub>mhseedance-2.0-fast-time</sub> | — | $0.273 | $0.325 | — | — | — | — |
+| MH-Seedance 2.0 Mini<br><sub>mhseedance-2.0-mini-time</sub> | — | $0.195 | $0.195 | — | — | — | — |
+| MH-Seedance 2.0<br><sub>mhseedance-2.0-time</sub> | — | $0.455 | $0.455 | — | $1.56 | — | $3.25 |
+| MH-Seedance 2.5 Flash<br><sub>mhseedance-2.5-flash-time</sub> | — | $0.286 | $0.481 | — | — | — | — |
+| MH-Seedance 2.5<br><sub>mhseedance-2.5-time</sub> | — | $0.468 | $0.507 | — | $1.625 | — | — |
 | MiniMax H3<br><sub>minimax-h3-time</sub> | — | — | — | $0.07 | $0.08 | — | — |
-| Wan 3.0 Video<br><sub>wan-3.0-time</sub> | — | $0.30 | $0.60 | — | $1.30 | — | — |
+| MZ-Seedance 2.0 Fast<br><sub>mzseedance-2.0-fast-time</sub> | — | $0.40 | $0.80 | — | — | — | — |
+| MZ-Seedance 2.0 Mini<br><sub>mzseedance-2.0-mini-time</sub> | — | $0.30 | $0.50 | — | — | — | — |
+| Seedance 2.0 Fast / Seedance 2.0<br><sub>seedance-2.0-fast-time</sub> | — | $0.45 | $0.59 | — | $0.70 | — | — |
 | Veo 3.1<br><sub>veo3.1-time</sub> | $0.14 | — | — | — | — | — | — |
-| auto-video-hd<br><sub>auto-video-hd, ll2-auto-hd</sub> | — | — | $0.0001 | — | $0.0001 | $0.0001 | — |
+| Wan 3.0 Video Prime<br><sub>wan-3.0-prime-time</sub> | — | $0.2925 | $0.585 | — | $1.17 | — | — |
+| Wan 3.0 Video<br><sub>wan-3.0-time</sub> | — | $0.165 | $0.33 | — | $0.66 | — | — |
 
 ### Caj per token (USD / 1M token)
 
@@ -217,7 +248,7 @@ client = OpenAI(
 )
 
 resp = client.chat.completions.create(
-    model="gpt-5.5",
+    model="gpt-6-astra",
     messages=[{"role": "user", "content": "Helo!"}],
 )
 print(resp.choices[0].message.content)

@@ -18,7 +18,7 @@ def main() -> None:
         sys.exit("Set FASTAITOKEN_API_KEY and FASTAITOKEN_BASE_URL (see the FastAIToken console).")
 
     client = OpenAI(api_key=key, base_url=base_url)
-    model = os.environ.get("FASTAITOKEN_MODEL", "gpt-5.5")
+    model = os.environ.get("FASTAITOKEN_MODEL", "gpt-6-astra")
     prompt = " ".join(sys.argv[1:]) or "Hello!"
 
     stream = client.chat.completions.create(

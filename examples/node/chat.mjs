@@ -14,7 +14,7 @@ if (!apiKey || !baseURL) {
 }
 
 const client = new OpenAI({ apiKey, baseURL });
-const model = process.env.FASTAITOKEN_MODEL ?? "gpt-5.5";
+const model = process.env.FASTAITOKEN_MODEL ?? "gpt-6-astra";
 const prompt = process.argv.slice(2).join(" ") || "Hello!";
 
 const stream = await client.chat.completions.create({

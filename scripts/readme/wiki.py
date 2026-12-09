@@ -4,7 +4,7 @@ Called from gen.build(); the publish workflow (.github/workflows/wiki.yml) copie
 repository's GitHub Wiki. Page links use wiki page names (file name without .md).
 """
 import gen as g
-from data import CLAUDE, DEEPSEEK, DOUBAO, GEMINI, GLM, KIMI, OAI, VIDEO_SEC, VIDEO_TOK
+from data import CLAUDE, DEEPSEEK, DOUBAO, GEMINI, GLM, KIMI, OAI, QWEN, VIDEO_SEC, VIDEO_TOK
 from data import OFFICIAL_AS_OF as OFFICIAL
 from extra import E, RATE, cn_range, disc, pct
 from i18n import T
@@ -106,7 +106,7 @@ def quick_start():
         g.table(["变量 Variable", "说明 Description"], [
             ["`FASTAITOKEN_API_KEY`", "控制台创建的 API Key / API key from the console"],
             ["`FASTAITOKEN_BASE_URL`", "控制台显示的 Base URL / Base URL shown in the console"],
-            ["`FASTAITOKEN_MODEL`", "可选，默认 `gpt-5.5` / Optional, defaults to `gpt-5.5`"],
+            ["`FASTAITOKEN_MODEL`", "可选，默认 `gpt-6-astra` / Optional, defaults to `gpt-6-astra`"],
         ], "ll"),
         "```bash\nexport FASTAITOKEN_API_KEY=sk-...\nexport FASTAITOKEN_BASE_URL=...   # 从控制台复制 / copy from the console\n```\n",
         "## 3. 发起请求 / Make a request\n",
@@ -114,21 +114,21 @@ def quick_start():
         "```python\nimport os\nfrom openai import OpenAI\n\n"
         "client = OpenAI(\n    api_key=os.environ[\"FASTAITOKEN_API_KEY\"],\n"
         "    base_url=os.environ[\"FASTAITOKEN_BASE_URL\"],\n)\n\n"
-        "resp = client.chat.completions.create(\n    model=\"gpt-5.5\",\n"
+        "resp = client.chat.completions.create(\n    model=\"gpt-6-astra\",\n"
         "    messages=[{\"role\": \"user\", \"content\": \"你好！Hello!\"}],\n)\n"
         "print(resp.choices[0].message.content)\n```\n",
         "### Node.js\n",
         "```js\nimport OpenAI from \"openai\";\n\n"
         "const client = new OpenAI({\n  apiKey: process.env.FASTAITOKEN_API_KEY,\n"
         "  baseURL: process.env.FASTAITOKEN_BASE_URL,\n});\n\n"
-        "const resp = await client.chat.completions.create({\n  model: \"gpt-5.5\",\n"
+        "const resp = await client.chat.completions.create({\n  model: \"gpt-6-astra\",\n"
         "  messages: [{ role: \"user\", content: \"你好！Hello!\" }],\n});\n"
         "console.log(resp.choices[0].message.content);\n```\n",
         "### curl\n",
         "```bash\ncurl -sS \"${FASTAITOKEN_BASE_URL%/}/chat/completions\" \\\n"
         "  -H \"Authorization: Bearer ${FASTAITOKEN_API_KEY}\" \\\n"
         "  -H \"Content-Type: application/json\" \\\n"
-        "  -d '{\"model\": \"gpt-5.5\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello!\"}]}'\n```\n",
+        "  -d '{\"model\": \"gpt-6-astra\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello!\"}]}'\n```\n",
         bi(f"完整可运行的示例（含流式输出）见 [examples/]({REPO}/tree/master/examples)。",
            f"Complete runnable examples (with streaming) are in [examples/]({REPO}/tree/master/examples)."),
         "## 4. 在其他工具中使用 / Use it in other tools\n",
@@ -177,8 +177,8 @@ def billing():
         g.table(["项目 Item", "说明 Notes"], [
             ["缓存读取 / Cache read", "命中缓存的输入 token 按「缓存读取」价计费，通常远低于输入价 / "
                                      "Cached input tokens are billed at the cache-read price, usually far below input"],
-            ["缓存写入 / Cache write", "写入缓存的 token 按「缓存写入」价计费；"
-                                      + T["zh"]["claude_1h"] + " / Tokens written to cache use the cache-write price; "
+            ["缓存写入 / Cache write", "写入缓存的 token 按此价计费。"
+                                      + T["zh"]["claude_1h"] + " / Tokens written to cache are billed at this price. "
                                       + T["en"]["claude_1h"]],
             ["长上下文 / Long context", "部分 OpenAI 模型超过 272K 上下文后单价更高 / "
                                        "Some OpenAI models cost more above 272K context"],
@@ -229,13 +229,13 @@ def models():
                 [[code(m), s if s == "—" else code(s), pp(i), pp(o), pp(w), pp(r)] for m, s, i, o, w, r in CLAUDE],
                 "llrrrr"),
         "## Gemini (Google)\n",
-        f"> {rate(zh, 'Gemini Chat / Coding', '0.3x')} / {rate(en, 'Gemini Chat / Coding', '0.3x')}\n",
+        f"> {rate(zh, 'Gemini Chat / Coding', '0.8x')} / {rate(en, 'Gemini Chat / Coding', '0.8x')}\n",
         g.table([h("c_model"), h("c_in"), h("c_out"), h("c_cr")],
                 [[code(m), pp(i), pp(o), pp(r)] for m, i, o, r in GEMINI]),
         f"## {zh['cn_title']} / Chinese models\n",
         bi("倍率 1x，实付价即标价。" + E["zh"]["cn_fx"].format(date=OFFICIAL),
            "Multiplier 1x: the price paid is the list price. " + E["en"]["cn_fx"].format(date=OFFICIAL)),
-        "### DeepSeek\n",
+        "### DeepSeek / Hunyuan / MiniMax / StepFun\n",
         f"> {zh['ds_peak']}：{peak}<br>{en['ds_peak']}: {peak}\n",
         g.table(cnh,
                 [[code(m) + (f"<br><sub>{zh['same']} {en['same']}: {s}</sub>" if s else ""), d(i), d(o), d(w), d(r),
@@ -248,6 +248,11 @@ def models():
         g.table(cnh,
                 [[code(m), d(i), d(o), d(w) + f"<br><sub>{zh['h1']} / {en['h1']}: {d(w1)}</sub>", d(r),
                   vs(m, None, i, o, r)] for m, i, o, w, w1, r in KIMI]),
+        f"### {zh['qwen_title']} / {en['qwen_title']}\n",
+        g.table(cnh,
+                [[code(m) + (f"<br><sub>{zh['same']} {en['same']}: {s}</sub>" if s else ""), d(i), d(o),
+                  d(w) + (f"<br><sub>{zh['h1']} / {en['h1']}: {d(w1)}</sub>" if w1 else ""), d(r),
+                  vs(m, None, i, o, r)] for m, s, i, o, w, w1, r in QWEN]),
         f"### {zh['doubao_title']} / {en['doubao_title']}\n",
         g.table(cnh,
                 [[code(m) + (f"<br><sub>{zh['same']} {en['same']}: {s}</sub>" if s else ""), d(i), d(o), d(w), d(r),
@@ -268,7 +273,7 @@ def models():
 
 def pricing_json():
     p = g.pricing()
-    sample = next(m for m in p["models"] if m["model"] == "gpt-5.5")
+    sample = next(m for m in p["models"] if m["model"] == "gpt-6-astra")
     import json
     L = [
         head("Pricing-JSON"),
