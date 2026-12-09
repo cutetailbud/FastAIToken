@@ -72,7 +72,7 @@ Multiplier 1x: the price paid is the list price. Chinese models are priced in CN
 | `deepseek-v4-pro`<br><sub>同价 same price: deepseek-v4-pro-ga-260813</sub> | $6.30 | $18.90 | $6.30 | $0.21 | 7 折<br>70% |
 | `deepseek-v4-1-flash-261017`<br><sub>同价 same price: deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 7 折<br>70% |
 | `hy4` | $3.00 | $9.00 | $3.00 | $0.15 | 5 折<br>50% |
-| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 105% |
+| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 原价<br>Full price |
 | `step-5` | $5.60 | $16.00 | $5.60 | $0.56 | 8 折<br>80% |
 
 ### 智谱 GLM / Zhipu GLM

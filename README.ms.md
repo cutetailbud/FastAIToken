@@ -56,7 +56,7 @@ Contoh kumpulan 0.3x: 0.3 ÷ 6.67 ≈ **4.5%** daripada harga rasmi.
 | Kumpulan Claude Max | 1.5x | ≈ 22.5% |
 | Laluan Korporat Claude Max | 1.9x | ≈ 28.5% |
 | Gemini Chat / Coding | 0.8x | ≈ 12.0% |
-| Model CN – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | ≈ 50% – 105% (berbeza mengikut model) |
+| Model CN – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | ≈ 50% – Harga penuh (berbeza mengikut model) |
 | Penjanaan Video – seedance/h3 | 1x | — |
 
 ## OpenAI
@@ -148,7 +148,7 @@ Model China memang dihargakan dalam CNY, jadi tiada perbezaan kadar tukaran: har
 | `deepseek-v4-pro`<br><sub>harga sama: deepseek-v4-pro-ga-260813</sub> | $6.30 | $18.90 | $6.30 | $0.21 | 70% |
 | `deepseek-v4-1-flash-261017`<br><sub>harga sama: deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 70% |
 | `hy4` | $3.00 | $9.00 | $3.00 | $0.15 | 50% |
-| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 105% |
+| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | Harga penuh |
 | `step-5` | $5.60 | $16.00 | $5.60 | $0.56 | 80% |
 
 ### Zhipu GLM
@@ -186,7 +186,7 @@ Model China memang dihargakan dalam CNY, jadi tiada perbezaan kadar tukaran: har
 
 ## Model Video
 
-33 model, termasuk Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0. Kumpulan “Penjanaan Video – seedance/h3”, pengganda **1x**. Sebahagian besar model video dihargakan dalam CNY, jadi tiada perbezaan kadar tukaran; perbandingan dengan harga rasmi belum dipaparkan.
+33 model, termasuk Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0. Kumpulan “Penjanaan Video – seedance/h3”, pengganda **1x**.
 
 ### Caj per saat (USD / saat)
 

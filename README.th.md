@@ -56,7 +56,7 @@ FastAIToken รวบรวมโมเดลภาษาขนาดใหญ�
 | กลุ่ม Claude Max | 1.5x | ≈ 22.5% |
 | สายองค์กร Claude Max | 1.9x | ≈ 28.5% |
 | Gemini Chat / Coding | 0.8x | ≈ 12.0% |
-| โมเดลจีน – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | ≈ 50% – 105% (แตกต่างตามโมเดล) |
+| โมเดลจีน – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | ≈ 50% – ราคาเต็ม (แตกต่างตามโมเดล) |
 | สร้างวิดีโอ – seedance/h3 | 1x | — |
 
 ## OpenAI
@@ -148,7 +148,7 @@ FastAIToken รวบรวมโมเดลภาษาขนาดใหญ�
 | `deepseek-v4-pro`<br><sub>ราคาเดียวกัน: deepseek-v4-pro-ga-260813</sub> | $6.30 | $18.90 | $6.30 | $0.21 | 70% |
 | `deepseek-v4-1-flash-261017`<br><sub>ราคาเดียวกัน: deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 70% |
 | `hy4` | $3.00 | $9.00 | $3.00 | $0.15 | 50% |
-| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 105% |
+| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | ราคาเต็ม |
 | `step-5` | $5.60 | $16.00 | $5.60 | $0.56 | 80% |
 
 ### Zhipu GLM
@@ -186,7 +186,7 @@ FastAIToken รวบรวมโมเดลภาษาขนาดใหญ�
 
 ## โมเดลวิดีโอ
 
-ทั้งหมด 33 โมเดล รวมถึง Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0 กลุ่ม「สร้างวิดีโอ – seedance/h3」ตัวคูณ **1x** โมเดลวิดีโอส่วนใหญ่คิดราคาเป็นหยวน จึงไม่มีส่วนต่างอัตราแลกเปลี่ยน และยังไม่แสดงการเทียบราคาทางการ
+ทั้งหมด 33 โมเดล รวมถึง Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0 กลุ่ม「สร้างวิดีโอ – seedance/h3」ตัวคูณ **1x**
 
 ### คิดค่าบริการรายวินาที (USD / วินาที)
 

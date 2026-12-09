@@ -56,7 +56,7 @@ FastAIToken Қытайдың және әлемнің жетекші үлкен �
 | Claude Max тобы | 1.5x | ≈ 22.5% |
 | Claude Max корпоративтік желісі | 1.9x | ≈ 28.5% |
 | Gemini Chat / Coding | 0.8x | ≈ 12.0% |
-| Қытай модельдері – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | ≈ 50% – 105% (модельге байланысты) |
+| Қытай модельдері – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | ≈ 50% – Негізгі баға (модельге байланысты) |
 | Бейне генерациялау – seedance/h3 | 1x | — |
 
 ## OpenAI
@@ -148,7 +148,7 @@ Gemini 3.8 Flash / Gemini 4 Argon / Carbon / Hydrogen / Neon қолдау көр
 | `deepseek-v4-pro`<br><sub>бағасы бірдей: deepseek-v4-pro-ga-260813</sub> | $6.30 | $18.90 | $6.30 | $0.21 | 70% |
 | `deepseek-v4-1-flash-261017`<br><sub>бағасы бірдей: deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 70% |
 | `hy4` | $3.00 | $9.00 | $3.00 | $0.15 | 50% |
-| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 105% |
+| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | Негізгі баға |
 | `step-5` | $5.60 | $16.00 | $5.60 | $0.56 | 80% |
 
 ### Zhipu GLM
@@ -186,7 +186,7 @@ Gemini 3.8 Flash / Gemini 4 Argon / Carbon / Hydrogen / Neon қолдау көр
 
 ## Бейне модельдері
 
-33 модель, соның ішінде Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0. «Бейне генерациялау – seedance/h3» тобы, коэффициент **1x**. Бейне модельдердің көбі юаньмен бағаланады, сондықтан бағам айырмасы жоқ; ресми бағамен салыстыру әзірге көрсетілмейді.
+33 модель, соның ішінде Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0. «Бейне генерациялау – seedance/h3» тобы, коэффициент **1x**.
 
 ### Секундтық төлем (USD / секунд)
 

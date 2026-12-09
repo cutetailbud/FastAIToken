@@ -56,7 +56,7 @@ FastAIToken 聚合了国内外主流大语言模型与视频生成模型，一�
 | Claude Max 分组 | 1.5x | 约 2.25 折（22.5%） |
 | Claude Max 企业线路 | 1.9x | 约 2.85 折（28.5%） |
 | Gemini Chat / Coding | 0.8x | 约 1.20 折（12.0%） |
-| 国模分组 - DeepSeek / GLM / Kimi / Qwen / 豆包 / 混元 / 阶跃 / MiniMax | 1x | 约 5 折 – 105%（因模型而异） |
+| 国模分组 - DeepSeek / GLM / Kimi / Qwen / 豆包 / 混元 / 阶跃 / MiniMax | 1x | 约 5 折 – 原价（因模型而异） |
 | 视频生成分组 - seedance/h3 | 1x | — |
 
 ## OpenAI
@@ -148,7 +148,7 @@ FastAIToken 聚合了国内外主流大语言模型与视频生成模型，一�
 | `deepseek-v4-pro`<br><sub>同价: deepseek-v4-pro-ga-260813</sub> | $6.30 | $18.90 | $6.30 | $0.21 | 7 折 |
 | `deepseek-v4-1-flash-261017`<br><sub>同价: deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek/deepseek-flash</sub> | $0.70 | $2.80 | $0.70 | $0.014 | 7 折 |
 | `hy4` | $3.00 | $9.00 | $3.00 | $0.15 | 5 折 |
-| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 105% |
+| `minimax-m4` | $5.25 | $21.00 | $5.25 | $0.315 | 原价 |
 | `step-5` | $5.60 | $16.00 | $5.60 | $0.56 | 8 折 |
 
 ### 智谱 GLM
@@ -186,7 +186,7 @@ FastAIToken 聚合了国内外主流大语言模型与视频生成模型，一�
 
 ## 视频模型
 
-共 33 个模型，支持 Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0。分组「视频生成分组 - seedance/h3」，倍率 **1x**。视频厂商多按人民币计价，不存在汇率差，暂未标注相当于官方价。
+共 33 个模型，支持 Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0。分组「视频生成分组 - seedance/h3」，倍率 **1x**。
 
 ### 按秒计费（美元 / 秒）
 
