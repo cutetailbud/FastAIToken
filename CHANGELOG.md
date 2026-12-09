@@ -12,7 +12,7 @@ All notable changes are documented here, following Keep a Changelog and Semantic
 - 「相当于官方价」区间两端改用与单行相同的格式（现为「约 5 折 – 105%」），因为 `minimax-m4` 标价为官方价的 105%
 - DeepSeek 的官方价参照改为「与我方标价同一时段」：flash 行按标价所在的空闲时段取官方空闲价，`deepseek-v4-pro` 为平价故取官方标准价（即高峰价 ¥9.00 / ¥27.00 / ¥0.30，厂商把空闲价定义为高峰价的一半），两行均为 7 折
 - 移除 `deepseek-v4-flash`：DeepSeek 已下线该模型，旧名请求由 V4.1-Flash-1017 承接并按 Flash 价计费，与 `deepseek-v4-1-flash-261017` 实为同一模型
-- 视频两张表末尾新增「相当于官方价」列（分组 1x，按 1 元 = 1 美元折算为约 1.50 折）
+- 修正视频分组的折扣：视频厂商（即梦 / 可灵 / 万相 / 海螺等）多按人民币计价，不存在汇率差，分组汇总此前按 1 ÷ 汇率显示「约 1.50 折」是错的，现改为「—」并在视频节说明；`pricing.json` 中 `video` 分组的 `vs_official_price` 改为 `null`
 - `pricing.json` 国模厂商字段修正：MiniMax / 阶跃 / 混元 此前会被一律标成 `tencent`
 - 核对视频价目：按秒计费表补齐至 25 行（共 33 个模型），`Wan 3.0 Video` 价格修正为 $0.165 / $0.33 / $0.66（原记作 $0.30 / $0.60 / $1.30，接近 Prime 档）；按 token 计费的 6 个模型全部核对无误
 - 核对国模对外价目：移除 `glm-5.1`（两档）与 `glm-5.2`（已不在对外价目内）；DeepSeek flash 主名改为 `deepseek-v4-1-flash-261017`，原 `deepseek-v4.1-flash` 降为同价别名

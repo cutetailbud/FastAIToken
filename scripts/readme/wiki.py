@@ -47,7 +47,11 @@ def head(page):
 
 def gdisc(gid, m):
     """'vs. official' cell for a group (zh): CN models are compared per model with the official CNY price."""
-    return cn_range("zh", *g.cn_span()) if gid == "cn-models" else disc("zh", m)
+    if gid == "cn-models":
+        return cn_range("zh", *g.cn_span())
+    if gid == "video":   # priced in CNY: no exchange-rate gap, and no official prices recorded yet
+        return "—"
+    return disc("zh", m)
 
 
 def groups():
@@ -212,7 +216,6 @@ def models():
         return zh_ if zh_ == en_ else f"{zh_}<br>{en_}"
 
     cnh = [h("c_model"), h("c_in"), h("c_out"), h("c_cw"), h("c_cr"), f"{E['zh']['c_disc']} {E['en']['c_disc']}"]
-    vid_disc = f"{disc('zh', 1)}<br>{disc('en', 1)}"   # video group is 1x, so every row is the same
     L = [
         head("Models-and-Pricing"),
         bi("单位：**美元 / 每 1M tokens**（另有说明除外）。带折扣的表格格式为 `实付价（标价）`，按表头所注分组折算；"
@@ -260,13 +263,13 @@ def models():
                   vs(m, None, i, o, r)] for m, s, i, o, w, r in DOUBAO]),
         f"## {zh['video_title']} / {en['video_title']}\n",
         f"### {zh['per_sec']} / {en['per_sec']}\n",
-        g.table([h("c_model"), h("c_default"), "480p", "720p", "768p", "1080p", "2K", "4K", f"{E['zh']['c_disc']} {E['en']['c_disc']}"],
-                [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs] + [vid_disc] for n, mid, *xs in VIDEO_SEC]),
+        g.table([h("c_model"), h("c_default"), "480p", "720p", "768p", "1080p", "2K", "4K"],
+                [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs] for n, mid, *xs in VIDEO_SEC]),
         f"### {zh['per_tok']} / {en['per_tok']}\n",
         f"{zh['tok_format']} / {en['tok_format']}\n",
-        g.table([h("c_model"), "480p", "720p", "1080p", "4K", f"{E['zh']['c_disc']} {E['en']['c_disc']}"],
+        g.table([h("c_model"), "480p", "720p", "1080p", "4K"],
                 [[f"{n}<br><sub>{mid}</sub>"] + [" / ".join(f"${v}" for v in x.split("/")) if x != "-" else "—"
-                                                for x in xs] + [vid_disc] for n, mid, *xs in VIDEO_TOK]),
+                                                for x in xs] for n, mid, *xs in VIDEO_TOK]),
         f"<sub>{zh['disclaimer']}<br>{en['disclaimer']}</sub>\n",
     ]
     return "\n".join(L)

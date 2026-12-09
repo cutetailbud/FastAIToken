@@ -126,10 +126,10 @@ def render(lc):
         rate=RATE, ex_pct=pct(0.3), ex_zhe=f"{0.3 / RATE * 10:.2f} 折") + "\n")
     a(f"### {t['sum_title']}\n")
     cn_cell = cn_range(lc, *cn_span())
-    a(table([t["c_group"], t["c_mult"], t["c_disc"]], [[n, f"{m}x", cn_cell if r is None else disc(lc, m, r)] for n, m, r in [
-        (G["oai_welfare"], 0.06, RATE), (G["oai_std"], 0.2, RATE), (G["oai_backup"], 0.25, RATE),
-        (G["oai_pro"], 0.3, RATE), (G["oai_ent"], 0.5, RATE), (G["cl_max"], 1.5, RATE), (G["cl_ent"], 1.9, RATE),
-        (t["gem"], 0.8, RATE), (t["cn"], 1, None), (t["vid"], 1, RATE)]]))
+    a(table([t["c_group"], t["c_mult"], t["c_disc"]], [[n, f"{m}x", c] for n, m, c in [
+        (G["oai_welfare"], 0.06, D(0.06)), (G["oai_std"], 0.2, D(0.2)), (G["oai_backup"], 0.25, D(0.25)),
+        (G["oai_pro"], 0.3, D(0.3)), (G["oai_ent"], 0.5, D(0.5)), (G["cl_max"], 1.5, D(1.5)), (G["cl_ent"], 1.9, D(1.9)),
+        (t["gem"], 0.8, D(0.8)), (t["cn"], 1, cn_cell), (t["vid"], 1, "—")]]))
 
     gh = [t["c_group"], t["c_mult"], t["c_disc"], t["c_tags"]]
     ga = "lrrl"
@@ -202,8 +202,8 @@ def render(lc):
     a(f"## {t['video_title']}\n")
     a(t["video_desc"] + "\n")
     a(f"### {t['per_sec']}\n")
-    a(table([t["c_model"], t["c_default"], "480p", "720p", "768p", "1080p", "2K", "4K", t["c_disc"]],
-            [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs] + [D(1)] for n, mid, *xs in VIDEO_SEC]))
+    a(table([t["c_model"], t["c_default"], "480p", "720p", "768p", "1080p", "2K", "4K"],
+            [[f"{n}<br><sub>{mid}</sub>"] + [d(x) for x in xs] for n, mid, *xs in VIDEO_SEC]))
     a(f"### {t['per_tok']}\n")
     a(t["tok_format"] + "\n")
 
@@ -212,8 +212,8 @@ def render(lc):
             return "—"
         x, y = s.split("/")
         return f"${x} / ${y}"
-    a(table([t["c_model"], "480p", "720p", "1080p", "4K", t["c_disc"]],
-            [[f"{n}<br><sub>{mid}</sub>"] + [rn(x) for x in xs] + [D(1)] for n, mid, *xs in VIDEO_TOK]))
+    a(table([t["c_model"], "480p", "720p", "1080p", "4K"],
+            [[f"{n}<br><sub>{mid}</sub>"] + [rn(x) for x in xs] for n, mid, *xs in VIDEO_TOK]))
 
     # ---------- Quick start ----------
     a(f"## {t['qs_title']}\n")
@@ -278,6 +278,8 @@ def pricing():
         if g["id"] == "cn-models":  # priced in CNY: compared per model with the official CNY price
             g["vs_official_price"] = None
             g["vs_official_price_range"] = list(cn_span())
+        elif g["id"] == "video":  # vendors price in CNY too; no official prices recorded yet
+            g["vs_official_price"] = None
 
     def tok(model, provider, inp, out, cw, cr, **kw):
         return dict(model=model, provider=provider, unit="USD/1M tokens",

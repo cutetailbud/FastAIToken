@@ -34,7 +34,7 @@ Chinese models are priced in CNY, so there is no exchange-rate gap: the list pri
 | Claude Max 企业线路 | Claude Max Enterprise Line | 1.9x | 约 2.85 折（28.5%） | `claude-max-enterprise` |
 | Gemini Chat / Coding | Gemini Chat / Coding | 0.8x | 约 1.20 折（12.0%） | `gemini-chat-coding` |
 | 国模分组 - DeepSeek / GLM / Kimi / Qwen / 豆包 / 混元 / 阶跃 / MiniMax | CN Models – DeepSeek / GLM / Kimi / Qwen / Doubao / Hunyuan / StepFun / MiniMax | 1x | 约 5 折 – 105%（因模型而异） | `cn-models` |
-| 视频生成分组 - seedance/h3 | Video Generation – seedance/h3 | 1x | 约 1.50 折（15.0%） | `video` |
+| 视频生成分组 - seedance/h3 | Video Generation – seedance/h3 | 1x | — | `video` |
 
 ### 如何选择分组 / Choosing a group
 

@@ -57,7 +57,7 @@ FastAIToken 聚合了国内外主流大语言模型与视频生成模型，一�
 | Claude Max 企业线路 | 1.9x | 约 2.85 折（28.5%） |
 | Gemini Chat / Coding | 0.8x | 约 1.20 折（12.0%） |
 | 国模分组 - DeepSeek / GLM / Kimi / Qwen / 豆包 / 混元 / 阶跃 / MiniMax | 1x | 约 5 折 – 105%（因模型而异） |
-| 视频生成分组 - seedance/h3 | 1x | 约 1.50 折（15.0%） |
+| 视频生成分组 - seedance/h3 | 1x | — |
 
 ## OpenAI
 
@@ -186,50 +186,50 @@ FastAIToken 聚合了国内外主流大语言模型与视频生成模型，一�
 
 ## 视频模型
 
-共 33 个模型，支持 Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0。分组「视频生成分组 - seedance/h3」，倍率 **1x**。
+共 33 个模型，支持 Seedance 2.5 / Kling 4.0 / MiniMax H3 / Veo 3.1 / Wan 3.0。分组「视频生成分组 - seedance/h3」，倍率 **1x**。视频厂商多按人民币计价，不存在汇率差，暂未标注相当于官方价。
 
 ### 按秒计费（美元 / 秒）
 
-| 模型 | 默认 | 480p | 720p | 768p | 1080p | 2K | 4K | 相当于官方价 |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| auto-video-hd<br><sub>auto-video-hd, ll2-auto-hd</sub> | — | — | $0.0001 | — | $0.0001 | $0.0001 | — | 约 1.50 折（15.0%） |
-| HappyWan Prime<br><sub>happywan-prime-time</sub> | — | $0.45 | $0.90 | — | $1.80 | — | — | 约 1.50 折（15.0%） |
-| HappyWan<br><sub>happywan-time</sub> | — | $0.30 | $0.60 | — | $1.20 | — | — | 约 1.50 折（15.0%） |
-| H-Seedance 2.0 Lite<br><sub>hseedance-2.0-lite-time</sub> | — | $0.297 | — | $0.375 | $0.50 | $0.625 | $0.75 | 约 1.50 折（15.0%） |
-| H-Seedance 2.0 Pro Fast<br><sub>hseedance-2.0-pro-fast-time</sub> | — | $0.335 | $0.645 | $0.645 | $1.40 | $1.54 | $1.694 | 约 1.50 折（15.0%） |
-| H-Seedance 2.0 Pro Mini<br><sub>hseedance-2.0-pro-mini-time</sub> | — | $0.209 | $0.412 | $0.412 | $0.90 | $0.99 | $1.089 | 约 1.50 折（15.0%） |
-| H-Seedance 2.0 Pro<br><sub>hseedance-2.0-pro-time</sub> | — | $0.416 | $0.795 | $0.795 | $1.73 | $4.30 | $4.90 | 约 1.50 折（15.0%） |
-| H-Seedance 2.5 Pro<br><sub>hseedance-2.5-pro-time</sub> | — | $0.606 | $1.188 | $1.188 | $2.587 | $6.37 | $7.007 | 约 1.50 折（15.0%） |
-| Kling 2.5<br><sub>kling-2.5-time</sub> | — | — | $0.30 | — | $0.50 | — | — | 约 1.50 折（15.0%） |
-| Kling 3.0 有声<br><sub>kling-3.0-audio-time</sub> | — | — | $0.90 | — | $1.20 | — | — | 约 1.50 折（15.0%） |
-| Kling 3.0<br><sub>kling-3.0-time</sub> | — | — | $0.60 | — | $0.80 | — | — | 约 1.50 折（15.0%） |
-| Kling 4.0<br><sub>kling-4.0-time</sub> | — | — | $1.00 | — | $1.50 | — | — | 约 1.50 折（15.0%） |
-| MAGI-2<br><sub>magi-2-time</sub> | — | — | — | — | $0.50 | — | — | 约 1.50 折（15.0%） |
-| MH-Seedance 2.0 Fast<br><sub>mhseedance-2.0-fast-time</sub> | — | $0.273 | $0.325 | — | — | — | — | 约 1.50 折（15.0%） |
-| MH-Seedance 2.0 Mini<br><sub>mhseedance-2.0-mini-time</sub> | — | $0.195 | $0.195 | — | — | — | — | 约 1.50 折（15.0%） |
-| MH-Seedance 2.0<br><sub>mhseedance-2.0-time</sub> | — | $0.455 | $0.455 | — | $1.56 | — | $3.25 | 约 1.50 折（15.0%） |
-| MH-Seedance 2.5 Flash<br><sub>mhseedance-2.5-flash-time</sub> | — | $0.286 | $0.481 | — | — | — | — | 约 1.50 折（15.0%） |
-| MH-Seedance 2.5<br><sub>mhseedance-2.5-time</sub> | — | $0.468 | $0.507 | — | $1.625 | — | — | 约 1.50 折（15.0%） |
-| MiniMax H3<br><sub>minimax-h3-time</sub> | — | — | — | $0.07 | $0.08 | — | — | 约 1.50 折（15.0%） |
-| MZ-Seedance 2.0 Fast<br><sub>mzseedance-2.0-fast-time</sub> | — | $0.40 | $0.80 | — | — | — | — | 约 1.50 折（15.0%） |
-| MZ-Seedance 2.0 Mini<br><sub>mzseedance-2.0-mini-time</sub> | — | $0.30 | $0.50 | — | — | — | — | 约 1.50 折（15.0%） |
-| Seedance 2.0 Fast / Seedance 2.0<br><sub>seedance-2.0-fast-time</sub> | — | $0.45 | $0.59 | — | $0.70 | — | — | 约 1.50 折（15.0%） |
-| Veo 3.1<br><sub>veo3.1-time</sub> | $0.14 | — | — | — | — | — | — | 约 1.50 折（15.0%） |
-| Wan 3.0 Video Prime<br><sub>wan-3.0-prime-time</sub> | — | $0.2925 | $0.585 | — | $1.17 | — | — | 约 1.50 折（15.0%） |
-| Wan 3.0 Video<br><sub>wan-3.0-time</sub> | — | $0.165 | $0.33 | — | $0.66 | — | — | 约 1.50 折（15.0%） |
+| 模型 | 默认 | 480p | 720p | 768p | 1080p | 2K | 4K |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| auto-video-hd<br><sub>auto-video-hd, ll2-auto-hd</sub> | — | — | $0.0001 | — | $0.0001 | $0.0001 | — |
+| HappyWan Prime<br><sub>happywan-prime-time</sub> | — | $0.45 | $0.90 | — | $1.80 | — | — |
+| HappyWan<br><sub>happywan-time</sub> | — | $0.30 | $0.60 | — | $1.20 | — | — |
+| H-Seedance 2.0 Lite<br><sub>hseedance-2.0-lite-time</sub> | — | $0.297 | — | $0.375 | $0.50 | $0.625 | $0.75 |
+| H-Seedance 2.0 Pro Fast<br><sub>hseedance-2.0-pro-fast-time</sub> | — | $0.335 | $0.645 | $0.645 | $1.40 | $1.54 | $1.694 |
+| H-Seedance 2.0 Pro Mini<br><sub>hseedance-2.0-pro-mini-time</sub> | — | $0.209 | $0.412 | $0.412 | $0.90 | $0.99 | $1.089 |
+| H-Seedance 2.0 Pro<br><sub>hseedance-2.0-pro-time</sub> | — | $0.416 | $0.795 | $0.795 | $1.73 | $4.30 | $4.90 |
+| H-Seedance 2.5 Pro<br><sub>hseedance-2.5-pro-time</sub> | — | $0.606 | $1.188 | $1.188 | $2.587 | $6.37 | $7.007 |
+| Kling 2.5<br><sub>kling-2.5-time</sub> | — | — | $0.30 | — | $0.50 | — | — |
+| Kling 3.0 有声<br><sub>kling-3.0-audio-time</sub> | — | — | $0.90 | — | $1.20 | — | — |
+| Kling 3.0<br><sub>kling-3.0-time</sub> | — | — | $0.60 | — | $0.80 | — | — |
+| Kling 4.0<br><sub>kling-4.0-time</sub> | — | — | $1.00 | — | $1.50 | — | — |
+| MAGI-2<br><sub>magi-2-time</sub> | — | — | — | — | $0.50 | — | — |
+| MH-Seedance 2.0 Fast<br><sub>mhseedance-2.0-fast-time</sub> | — | $0.273 | $0.325 | — | — | — | — |
+| MH-Seedance 2.0 Mini<br><sub>mhseedance-2.0-mini-time</sub> | — | $0.195 | $0.195 | — | — | — | — |
+| MH-Seedance 2.0<br><sub>mhseedance-2.0-time</sub> | — | $0.455 | $0.455 | — | $1.56 | — | $3.25 |
+| MH-Seedance 2.5 Flash<br><sub>mhseedance-2.5-flash-time</sub> | — | $0.286 | $0.481 | — | — | — | — |
+| MH-Seedance 2.5<br><sub>mhseedance-2.5-time</sub> | — | $0.468 | $0.507 | — | $1.625 | — | — |
+| MiniMax H3<br><sub>minimax-h3-time</sub> | — | — | — | $0.07 | $0.08 | — | — |
+| MZ-Seedance 2.0 Fast<br><sub>mzseedance-2.0-fast-time</sub> | — | $0.40 | $0.80 | — | — | — | — |
+| MZ-Seedance 2.0 Mini<br><sub>mzseedance-2.0-mini-time</sub> | — | $0.30 | $0.50 | — | — | — | — |
+| Seedance 2.0 Fast / Seedance 2.0<br><sub>seedance-2.0-fast-time</sub> | — | $0.45 | $0.59 | — | $0.70 | — | — |
+| Veo 3.1<br><sub>veo3.1-time</sub> | $0.14 | — | — | — | — | — | — |
+| Wan 3.0 Video Prime<br><sub>wan-3.0-prime-time</sub> | — | $0.2925 | $0.585 | — | $1.17 | — | — |
+| Wan 3.0 Video<br><sub>wan-3.0-time</sub> | — | $0.165 | $0.33 | — | $0.66 | — | — |
 
 ### 按 token 计费（美元 / 每 1M tokens）
 
 格式：`带视频参考 / 无参考`
 
-| 模型 | 480p | 720p | 1080p | 4K | 相当于官方价 |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| Seedance 2.0 Mini<br><sub>seedance-2.0-mini-token</sub> | $12.60 / $20.70 | $12.60 / $20.70 | $13.95 / $22.95 | — | 约 1.50 折（15.0%） |
-| Seedance 2.0 Fast<br><sub>seedance-2.0-fast-token</sub> | $19.80 / $33.30 | $19.80 / $33.30 | $22.05 / $37.80 | — | 约 1.50 折（15.0%） |
-| Seedance 2.0 Pro<br><sub>seedance-2.0-pro-token</sub> | $25.20 / $41.40 | $25.20 / $41.40 | $27.90 / $45.90 | $14.40 / $23.40 | 约 1.50 折（15.0%） |
-| Seedance 2.0<br><sub>seedance-2.0-token</sub> | $28.00 / $46.00 | $28.00 / $46.00 | $31.00 / $51.00 | $16.00 / $26.00 | 约 1.50 折（15.0%） |
-| Seedance 2.5 Pro<br><sub>seedance-2.5-pro-token</sub> | — | $37.80 / $63.00 | $41.85 / $69.30 | — | 约 1.50 折（15.0%） |
-| Seedance 2.5<br><sub>seedance-2.5-token</sub> | $42.00 / $70.00 | $42.00 / $70.00 | $33.12 / $55.44 | — | 约 1.50 折（15.0%） |
+| 模型 | 480p | 720p | 1080p | 4K |
+| :--- | ---: | ---: | ---: | ---: |
+| Seedance 2.0 Mini<br><sub>seedance-2.0-mini-token</sub> | $12.60 / $20.70 | $12.60 / $20.70 | $13.95 / $22.95 | — |
+| Seedance 2.0 Fast<br><sub>seedance-2.0-fast-token</sub> | $19.80 / $33.30 | $19.80 / $33.30 | $22.05 / $37.80 | — |
+| Seedance 2.0 Pro<br><sub>seedance-2.0-pro-token</sub> | $25.20 / $41.40 | $25.20 / $41.40 | $27.90 / $45.90 | $14.40 / $23.40 |
+| Seedance 2.0<br><sub>seedance-2.0-token</sub> | $28.00 / $46.00 | $28.00 / $46.00 | $31.00 / $51.00 | $16.00 / $26.00 |
+| Seedance 2.5 Pro<br><sub>seedance-2.5-pro-token</sub> | — | $37.80 / $63.00 | $41.85 / $69.30 | — |
+| Seedance 2.5<br><sub>seedance-2.5-token</sub> | $42.00 / $70.00 | $42.00 / $70.00 | $33.12 / $55.44 | — |
 
 ## 快速开始
 
