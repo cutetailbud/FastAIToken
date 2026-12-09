@@ -12,6 +12,7 @@ All notable changes are documented here, following Keep a Changelog and Semantic
 - 「相当于官方价」区间两端改用与单行相同的格式（现为「约 5 折 – 105%」），因为 `minimax-m4` 标价为官方价的 105%
 - DeepSeek 的官方价参照改为「与我方标价同一时段」：flash 行按标价所在的空闲时段取官方空闲价，`deepseek-v4-pro` 为平价故取官方标准价（即高峰价 ¥9.00 / ¥27.00 / ¥0.30，厂商把空闲价定义为高峰价的一半），两行均为 7 折
 - 移除 `deepseek-v4-flash`：DeepSeek 已下线该模型，旧名请求由 V4.1-Flash-1017 承接并按 Flash 价计费，与 `deepseek-v4-1-flash-261017` 实为同一模型
+- 所有折扣数值改为加粗：分组汇总、OpenAI / Claude 分组表、国模与视频各表的「相当于官方价」列
 - 视频两张表新增「相当于官方价」列，并修正分组汇总：此前按 1 ÷ 汇率显示「约 1.50 折」是错的（视频厂商按人民币计价，1 元 = 1 美元额度，应与官方价直接对比），现为「约 5.5 折 – 原价」。31 行中 15 行有官方价可比：可灵 4 行与 HappyWan 2 行为原价、万相 5.5 / 6.5 折、MAGI-2 9.37 折、Seedance 按 token 6 行 9 折至原价；其余 16 行标「—」
 - 新增 `OFFICIAL_VIDEO_SEC` / `OFFICIAL_VIDEO_TOK`（逐个核对厂商价格页，2026-12）。人民币计价的厂商直接相除；美元计价的上游（Sand AI $0.08/秒）先按汇率折算 —— 否则 MAGI-2 会被算成 625% 而不是 9.37 折
 - `pricing.json` 视频模型新增 `vs_official`，`video` 分组新增 `vs_official_price_range`

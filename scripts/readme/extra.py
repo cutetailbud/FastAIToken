@@ -61,10 +61,15 @@ def pct(m, rate=RATE):
     return f"{p:.2f}%" if p < 1 else f"{p:.1f}%"
 
 
+def b(x):
+    """Bold, so every discount figure stands out in its table cell."""
+    return f"**{x}**"
+
+
 def disc(code, m, rate=RATE):
     if code == "zh":
-        return f"约 {m / rate * 10:.2f} 折（{pct(m, rate)}）"
-    return f"≈ {pct(m, rate)}"
+        return b(f"约 {m / rate * 10:.2f} 折（{pct(m, rate)}）")
+    return b(f"≈ {pct(m, rate)}")
 
 
 def _g(x):
@@ -72,19 +77,19 @@ def _g(x):
 
 
 def ratio(code, r):
-    """list price / official CNY price, e.g. 0.7 -> '7 折' (zh) or '70%'."""
+    """list price / official CNY price, e.g. 0.7 -> '**7 折**' (zh) or '**70%**'."""
     if abs(r - 1) < 1e-9:
-        return E[code]["cn_eq"]
+        return b(E[code]["cn_eq"])
     if code == "zh" and r < 1:
-        return f"{_g(r * 10)} 折"
+        return b(f"{_g(r * 10)} 折")
     if 1 < r <= 1.1:  # at most a tenth above official: there is no discount to state, so say so
-        return E[code]["cn_full"]
-    return f"{_g(r * 100)}%"  # materially above official: show the real figure rather than hide it
+        return b(E[code]["cn_full"])
+    return b(f"{_g(r * 100)}%")  # materially above official: show the real figure rather than hide it
 
 
 def ratio_short(code, r):
     """Like ratio(), but says 原价 rather than the longer 与官方价相同 — for use inside a span."""
-    return E[code]["cn_full"] if abs(r - 1) < 1e-9 else ratio(code, r)
+    return b(E[code]["cn_full"]) if abs(r - 1) < 1e-9 else ratio(code, r)
 
 
 def cn_range(code, lo, hi):

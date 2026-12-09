@@ -8,8 +8,8 @@
 
 | 分组 Group | 倍率 Multiplier | 相当于官方价 vs. official |
 | :--- | ---: | ---: |
-| OpenAI Pro 企业线路 / OpenAI Pro Enterprise Line | 0.5x | 约 0.75 折（7.5%） |
-| Claude Max 企业线路 / Claude Max Enterprise Line | 1.9x | 约 2.85 折（28.5%） |
+| OpenAI Pro 企业线路 / OpenAI Pro Enterprise Line | 0.5x | **约 0.75 折（7.5%）** |
+| Claude Max 企业线路 / Claude Max Enterprise Line | 1.9x | **约 2.85 折（28.5%）** |
 
 ## 联系方式 / Contact
 
